@@ -1,0 +1,1576 @@
+{
+  "common": {
+    "all": "Tous",
+    "actions": {
+      "title": "Actions",
+      "view": "Voir",
+      "edit": "Modifier",
+      "delete": "Supprimer",
+      "duplicate": "Dupliquer",
+      "save": "Enregistrer",
+      "update": "Mettre à jour",
+      "cancel": "Annuler",
+      "back": "Retour",
+      "close": "Fermer",
+      "confirm": "Confirmer",
+      "yes": "Oui",
+      "no": "Non",
+      "create": "Créer",
+      "addTransaction": "Ajouter Transaction",
+      "newTransaction": "Nouvelle Transaction",
+      "viewTransaction": "Voir Transaction",
+      "editTransaction": "Modifier Transaction",
+      "deleteTransaction": "Supprimer Transaction",
+      "approve": "Approuver",
+      "reject": "Rejeter",
+      "process": "Traiter",
+      "reverse": "Annuler",
+      "export": "Exporter",
+      "import": "Importer",
+      "filter": "Filtrer",
+      "search": "Rechercher",
+      "refresh": "Actualiser",
+      "print": "Imprimer",
+      "download": "Télécharger",
+      "upload": "Télécharger",
+      "send": "Envoyer",
+      "activate": "Activer",
+      "deactivate": "Désactiver"
+    },
+    "table": {
+      "rowsPerPage": "Lignes par page",
+      "of": "sur",
+      "noResults": "Aucun résultat trouvé",
+      "selectAll": "Tout sélectionner",
+      "selectedItems": "{count} élément(s) sélectionné(s)",
+      "sortBy": "Trier par",
+      "ascending": "Croissant",
+      "descending": "Décroissant"
+    },
+    "status": {
+      "active": "Actif",
+      "inactive": "Inactif",
+      "pending": "En attente",
+      "completed": "Terminé",
+      "failed": "Échoué",
+      "cancelled": "Annulé",
+      "processing": "En cours",
+      "approved": "Approuvé",
+      "rejected": "Rejeté",
+      "reversed": "Annulé",
+      "draft": "Brouillon",
+      "published": "Publié",
+      "archived": "Archivé"
+    },
+    "transactionTypes": {
+      "debit": "Débit",
+      "credit": "Crédit",
+      "transfer": "Virement",
+      "deposit": "Dépôt",
+      "withdrawal": "Retrait",
+      "payment": "Paiement",
+      "refund": "Remboursement",
+      "fee": "Frais",
+      "interest": "Intérêt",
+      "adjustment": "Ajustement"
+    },
+    "paymentMethods": {
+      "cash": "Espèces",
+      "card": "Carte",
+      "check": "Chèque",
+      "transfer": "Virement",
+      "online": "En ligne",
+      "mobile": "Mobile"
+    },
+    "messages": {
+      "loading": "Chargement...",
+      "saving": "Enregistrement...",
+      "saved": "Enregistré avec succès",
+      "error": "Une erreur s'est produite",
+      "confirmDelete": "Êtes-vous sûr de vouloir supprimer cet élément ?",
+      "noData": "Aucune donnée disponible",
+      "transactionCreated": "Transaction créée avec succès",
+      "transactionUpdated": "Transaction mise à jour avec succès",
+      "transactionDeleted": "Transaction supprimée avec succès",
+      "transactionApproved": "Transaction approuvée avec succès",
+      "transactionRejected": "Transaction rejetée avec succès",
+      "transactionProcessed": "Transaction traitée avec succès",
+      "transactionReversed": "Transaction annulée avec succès",
+      "insufficientFunds": "Fonds insuffisants",
+      "accountNotFound": "Compte non trouvé",
+      "invalidAmount": "Montant invalide",
+      "transactionLimitExceeded": "Limite de transaction dépassée",
+      "dailyLimitExceeded": "Limite quotidienne dépassée",
+      "confirmTransaction": "Êtes-vous sûr de vouloir effectuer cette transaction ?",
+      "confirmReversal": "Êtes-vous sûr de vouloir annuler cette transaction ?",
+      "success": "Opération réussie",
+      "warning": "Attention",
+      "info": "Information",
+      "networkError": "Erreur de connexion réseau",
+      "serverError": "Erreur serveur",
+      "sessionExpired": "Session expirée",
+      "accessDenied": "Accès refusé",
+      "invalidCredentials": "Identifiants invalides"
+    },
+    "validation": {
+      "required": "Ce champ est obligatoire",
+      "email": "Veuillez saisir une adresse email valide",
+      "minLength": "Minimum {min} caractères requis",
+      "maxLength": "Maximum {max} caractères autorisés",
+      "numeric": "Veuillez saisir un nombre valide",
+      "positive": "La valeur doit être positive",
+      "minAmount": "Le montant minimum est {min}",
+      "maxAmount": "Le montant maximum est {max}",
+      "invalidAccount": "Numéro de compte invalide",
+      "futureDate": "La date ne peut pas être dans le futur",
+      "pastDate": "La date ne peut pas être dans le passé",
+      "invalidDate": "Date invalide",
+      "amountRequired": "Le montant est obligatoire",
+      "accountRequired": "Le compte est obligatoire",
+      "descriptionRequired": "La description est obligatoire",
+      "phoneInvalid": "Numéro de téléphone invalide",
+      "urlInvalid": "URL invalide",
+      "duplicateEntry": "Cette entrée existe déjà",
+      "passwordWeak": "Mot de passe trop faible",
+      "passwordMismatch": "Les mots de passe ne correspondent pas"
+    },
+    "labels": {
+      "date": "Date",
+      "time": "Heure",
+      "amount": "Montant",
+      "balance": "Solde",
+      "account": "Compte",
+      "reference": "Référence",
+      "description": "Description",
+      "notes": "Notes",
+      "category": "Catégorie",
+      "subcategory": "Sous-catégorie",
+      "currency": "Devise",
+      "exchangeRate": "Taux de change",
+      "fees": "Frais",
+      "tax": "Taxe",
+      "total": "Total",
+      "subtotal": "Sous-total",
+      "from": "De",
+      "to": "À",
+      "sender": "Expéditeur",
+      "recipient": "Destinataire",
+      "moreOptions": "Plus d'options",
+      "actions": "Actions",
+      "name": "Nom",
+      "code": "Code",
+      "type": "Type",
+      "value": "Valeur",
+      "quantity": "Quantité",
+      "price": "Prix",
+      "address": "Adresse",
+      "phone": "Téléphone",
+      "email": "Email",
+      "website": "Site web",
+      "country": "Pays",
+      "city": "Ville",
+      "company": "Entreprise"
+    },
+    "placeholders": {
+      "enterAmount": "Saisir le montant",
+      "enterDescription": "Saisir la description",
+      "enterReference": "Saisir la référence",
+      "selectAccount": "Sélectionner un compte",
+      "selectCategory": "Sélectionner une catégorie",
+      "selectDate": "Sélectionner une date",
+      "searchTransactions": "Rechercher des transactions...",
+      "enterNotes": "Saisir des notes (optionnel)",
+      "search": "Rechercher...",
+      "enterName": "Saisir le nom",
+      "enterCode": "Saisir le code",
+      "enterEmail": "Saisir l'email",
+      "enterPhone": "Saisir le téléphone",
+      "selectCountry": "Sélectionner un pays",
+      "selectCity": "Sélectionner une ville"
+    },
+    "form": {
+      "required": "Champ obligatoire",
+      "optional": "Optionnel",
+      "selectOption": "Sélectionner une option",
+      "enterValue": "Saisir une valeur",
+      "chooseFile": "Choisir un fichier",
+      "dragDropFile": "Glisser-déposer le fichier ici"
+    },
+    "currency": {
+      "euro": "€",
+      "format": "{{amount}} €",
+      "tnd": "TND",
+      "usd": "USD"
+    },
+    "dates": {
+      "today": "Aujourd'hui",
+      "yesterday": "Hier",
+      "thisWeek": "Cette semaine",
+      "thisMonth": "Ce mois",
+      "thisYear": "Cette année",
+      "lastWeek": "Semaine dernière",
+      "lastMonth": "Mois dernier",
+      "lastYear": "Année dernière"
+    }
+  },
+  "navigation": {
+    "dashboards": "Tableaux de bord",
+    "crm": "GRC",
+    "analytics": "Analytique",
+    "eCommerce": "Commerce électronique",
+    "academy": "Académie",
+    "logistics": "Logistique",
+    "frontPages": "Premières pages",
+    "landing": "Atterrissage",
+    "pricing": "Tarifs",
+    "payment": "Paiement",
+    "checkout": "Vérifier",
+    "helpCenter": "Centre d'aide",
+    "appsPages": "Applications et pages",
+    "apps": "Apps",
+    "dashboard": "Tableau de bord",
+    "products": "Produits",
+    "list": "Liste",
+    "add": "Ajouter",
+    "category": "Catégorie",
+    "orders": "Ordres",
+    "details": "Détails",
+    "customers": "Clients",
+    "manageReviews": "Gérer les avis",
+    "referrals": "Références",
+    "settings": "Paramètres",
+    "myCourses": "Mes cours",
+    "courseDetails": "Détails du cours",
+    "fleet": "Flotte",
+    "email": "E-mail",
+    "chat": "Chat",
+    "calendar": "Calendrier",
+    "kanban": "Kanban",
+    "invoice": "Facture",
+    "preview": "Aperçu",
+    "edit": "Éditer",
+    "user": "Utilisateur",
+    "view": "Voir",
+    "rolesPermissions": "Rôles et autorisations",
+    "roles": "Rôles",
+    "permissions": "Autorisations",
+    "pages": "Pages",
+    "userProfile": "Profil de l'utilisateur",
+    "accountSettings": "Paramètres du compte",
+    "faq": "FAQ",
+    "miscellaneous": "Divers",
+    "comingSoon": "À venir",
+    "underMaintenance": "En maintenance",
+    "pageNotFound404": "Page non trouvée - 404",
+    "notAuthorized401": "Non autorisé - 401",
+    "authPages": "Pages d'authentification",
+    "login": "Connexion",
+    "loginV1": "Connexion v1",
+    "loginV2": "Connexion v2",
+    "register": "S'inscrire",
+    "registerV1": "Enregistrer v1",
+    "registerV2": "Enregistrer v2",
+    "registerMultiSteps": "Enregistrer plusieurs étapes",
+    "verifyEmail": "Vérifier les courriels",
+    "verifyEmailV1": "Vérifier l'e-mail v1",
+    "verifyEmailV2": "Vérifier l'e-mail v2",
+    "forgotPassword": "Mot de passe oublié",
+    "forgotPasswordV1": "Mot de passe oublié v1",
+    "forgotPasswordV2": "Mot de passe oublié v2",
+    "resetPassword": "Réinitialiser le mot de passe",
+    "resetPasswordV1": "Réinitialiser le mot de passe v1",
+    "resetPasswordV2": "Réinitialiser le mot de passe v2",
+    "twoSteps": "Deux étapes",
+    "twoStepsV1": "Deux étapes v1",
+    "twoStepsV2": "Deux étapes v2",
+    "wizardExamples": "Exemples d'assistants",
+    "propertyListing": "Liste des biens",
+    "createDeal": "Créer un accord",
+    "dialogExamples": "Exemples de dialogue",
+    "widgetExamples": "Exemples de widgets",
+    "basic": "Basique",
+    "advanced": "Avancée",
+    "statistics": "Statistiques",
+    "actions": "Actions",
+    "formsAndTables": "Formulaires et tableaux",
+    "formLayouts": "Dispositions de formulaire",
+    "formValidation": "Validation du formulaire",
+    "formWizard": "Assistant de formulaire",
+    "reactTable": "Tableau de réaction",
+    "formELements": "Éléments de formulaire",
+    "muiTables": "Tableaux MUI",
+    "chartsMisc": "Graphiques & Divers",
+    "charts": "Graphiques",
+    "recharts": "Regraphiques",
+    "apex": "Sommet",
+    "foundation": "Fondation",
+    "components": "Composants",
+    "menuExamples": "Exemples de menus",
+    "raiseSupport": "Augmenter le soutien",
+    "documentation": "Documentation",
+    "others": "Autres",
+    "itemWithBadge": "Article avec badge",
+    "externalLink": "Lien externe",
+    "menuLevels": "Niveaux de menus",
+    "menuLevel2": "Niveau menu 2",
+    "menuLevel3": "Niveau menu 3",
+    "disabledMenu": "Menu désactivé",
+    "depots": "Dépôts",
+    "caissiers": "Caissiers",
+    "reports": "Rapports",
+    "comptes": "Comptes",
+    "cloture": "Clôture",
+    "GestionArticle": "Gestion Articles",
+    "listeRayon": "Liste Rayons",
+    "listeTaxe": "Liste Taxes",
+    "listefamille": "Liste Familles",
+    "ficheArticle": "Liste Articles",
+    "listeGamme": "Liste Gammes",
+    "listeMarque": "Liste Marques",
+    "GestionClients": "Gestion Clients",
+    "listeClients": "Liste Clients",
+    "ListeFournisseur": "Liste Fournisseurs",
+    "listeVehicule": "Liste Véhicules",
+    "listeVehiculeAv": "Liste Véhicules Avancés",
+    "depense": "Dépenses",
+    "stock": "Stock",
+    "stockParDepot": "Stock par Dépôt",
+    "facture": "Factures",
+    "documents": "Documents",
+    "depot": "Gestion Dépôt",
+    "Cloture": "Clôture",
+    "GestionBancaire": "Gestion Bancaire",
+    "ListeBanque": "Liste Banques",
+    "ListeCompte": "Liste Comptes",
+    "Tresorerie": "Trésorerie",
+    "transactions": "Transactions",
+    "Supervision": "Analyse & Supervision",
+    "objectifs": "Objectifs",
+    "planification": "Rapports de Visites",
+    "ajouterPlanning": "Gestion Tournées",
+    "clients": "Répertoire Clients",
+    "ventesDoc": "Ventes par Doc",
+    "ventesArt": "Ventes par Article",
+    "reglements": "Règlements",
+    "Finance": "Finance & Banque",
+    "stockSession": "stock Session"
+  },
+  "users": {
+    "title": "Gestion des Utilisateurs",
+    "subtitle": "Gérez les utilisateurs de votre système",
+    "addUser": "Ajouter Utilisateur",
+    "editUser": "Modifier Utilisateur",
+    "viewUser": "Voir Utilisateur",
+    "edit": "Modifier",
+    "delete": "Supprimer",
+    "cancel": "Annuler",
+    "admin": "Admin",
+    "user": "Utilisateur",
+    "role": "Rôle",
+    "avatar": "Photo de profil (URL)",
+    "designation": "Poste",
+    "fields": {
+      "firstName": "Prénom",
+      "lastName": "Nom",
+      "email": "Email",
+      "role": "Rôle",
+      "status": "Statut",
+      "phone": "Téléphone",
+      "department": "Département",
+      "joinDate": "Date d'embauche"
+    },
+    "chips": {
+      "admin": "Admin",
+      "user": "Utilisateur",
+      "active": "Actif"
+    },
+    "roles": {
+      "admin": "Administrateur",
+      "user": "Utilisateur",
+      "manager": "Gestionnaire",
+      "supervisor": "Superviseur"
+    },
+    "stats": {
+      "projects": "Projets",
+      "tasks": "Tâches",
+      "connections": "Connexions"
+    },
+    "actions": {
+      "newUser": "Nouvel Utilisateur",
+      "resetPassword": "Réinitialiser mot de passe",
+      "lockAccount": "Verrouiller le compte",
+      "unlockAccount": "Déverrouiller le compte"
+    }
+  },
+  "profile": {
+    "prenom": "Prénom",
+    "nom": "Nom complet",
+    "socite": "Société",
+    "contact": "Contact",
+    "address": "Adresse",
+    "code_postal": "Code Postal",
+    "country": "Pays",
+    "company": "Entreprise",
+    "enterprise": "Entreprise",
+    "connected": "Connecté",
+    "since": "Depuis",
+    "companyLogo": "Logo de l'entreprise",
+    "profileBackground": "Arrière-plan du profil",
+    "contactInfo": "Informations de contact",
+    "businessActivity": "Activité commerciale",
+    "location": "Localisation",
+    "joiningDate": "Date d'adhésion",
+    "email": "Email",
+    "phone": "Téléphone",
+    "fax": "Fax",
+    "mobile": "Mobile",
+    "city": "Ville",
+    "website": "Site web",
+    "taxNumber": "Numéro fiscal",
+    "companyId": "ID de l'entreprise",
+    "bankAccount": "Compte bancaire",
+    "bank": "Banque",
+    "financialResponsible": "Responsable financier",
+    "establishmentNumber": "Numéro d'établissement",
+    "commercialRegister": "Registre commercial",
+    "postalAccount": "Compte postal",
+    "customsCode": "Code douanier",
+    "marketOrigin": "Origine du marché",
+    "localAndExport": "Marché local et export",
+    "softwareDevelopment": "Développement de logiciels et services informatiques",
+    "fields": {
+      "email": "Email"
+    },
+    "actions": {
+      "save": "Enregistrer les modifications"
+    },
+    "photo": {
+      "alt": "Logo de l'entreprise",
+      "upload": "Télécharger un nouveau logo",
+      "reset": "Réinitialiser",
+      "restrictions": "Formats autorisés : JPG, GIF ou PNG. Taille maximale : 800 Ko"
+    }
+  },
+  "account": {
+    "countries": {
+      "tunisia": "Tunisie",
+      "france": "France",
+      "algeria": "Algérie",
+      "morocco": "Maroc",
+      "libya": "Libye",
+      "usa": "États-Unis",
+      "uk": "Royaume-Uni",
+      "germany": "Allemagne",
+      "spain": "Espagne",
+      "italy": "Italie",
+      "canada": "Canada",
+      "australia": "Australie"
+    },
+    "languages": {
+      "french": "Français",
+      "english": "Anglais",
+      "arabic": "Arabe"
+    }
+  },
+  "userProfile": {
+    "tabs": {
+      "profile": "Profil",
+      "teams": "Équipes",
+      "projects": "Projets",
+      "connections": "Connexions"
+    }
+  },
+  "tabs": {
+    "company": "Entreprise",
+    "contact": "Contact",
+    "address": "Adresse",
+    "legal": "Légal",
+    "banking": "Bancaire",
+    "additional": "Divers",
+    "documents": "Numérotation des documents",
+    "fiscal": "Configuration fiscale",
+    "security": "Sécurité",
+    "roles": "Gestion des rôles"
+  },
+  "company": {
+    "sections": {
+      "general": "Informations générales de l'entreprise",
+      "contact": "Coordonnées de contact",
+      "address": "Adresse de l'entreprise"
+    },
+    "fields": {
+      "commercialName": "Nom commercial",
+      "commercialActivity": "Activité commerciale",
+      "email": "Adresse e-mail",
+      "website": "Site web",
+      "id": "Identifiant entreprise",
+      "marketOrigin": "Origine du marché",
+      "phone": "Téléphone fixe",
+      "gsm": "Téléphone mobile",
+      "fax": "Fax",
+      "financialResponsible": "Responsable financier",
+      "address": "Adresse complète",
+      "city": "Ville",
+      "country": "Pays",
+      "commercialRegister": "Registre commercial",
+      "fiscalNumber": "Matricule fiscal",
+      "vatCode": "Code TVA",
+      "customsCode": "Code douane",
+      "categoryCode": "Code catégorie",
+      "depositId": "ID dépôt",
+      "secondaryEstablishment": "N° établissement secondaire",
+      "bankAccount": "Compte bancaire (IBAN)",
+      "bank": "Banque",
+      "postalAccount": "Compte postal (CCP)",
+      "logo": "URL du logo"
+    },
+    "placeholders": {
+      "commercialName": "Nom de votre entreprise",
+      "commercialActivity": "Secteur d'activité",
+      "email": "contact@entreprise.com",
+      "website": "https://www.entreprise.com",
+      "id": "TC2025001",
+      "marketOrigin": "Marché local et export",
+      "phone": "+216 71 123 456",
+      "gsm": "+216 98 765 432",
+      "fax": "+216 71 123 457",
+      "financialResponsible": "Ahmed Ben Salem",
+      "address": "15 Avenue Habib Bourguiba",
+      "city": "Tunis",
+      "commercialRegister": "RC123456",
+      "fiscalNumber": "0123456789ABC",
+      "vatCode": "TN123456789",
+      "customsCode": "TN001234",
+      "categoryCode": "CAT001",
+      "depositId": "DEP789456",
+      "secondaryEstablishment": "ETAB2025",
+      "bankAccount": "TN59 1234 5678 9012 3456 7890 12",
+      "bank": "Banque Internationale Arabe de Tunisie",
+      "postalAccount": "CCP 12345678",
+      "logo": "/images/logos/entreprise-logo.png"
+    },
+    "actions": {
+      "save": "Enregistrer les informations",
+      "reset": "Réinitialiser"
+    }
+  },
+  "documents": {
+    "sections": {
+      "numbering": "Début des numérotations de documents"
+    },
+    "fields": {
+      "command": "Commande",
+      "commandNumber": "Numérotation Commande",
+      "quote": "Devis",
+      "quoteNumber": "Numérotation Devis",
+      "preparation": "Bon de Préparation",
+      "preparationNumber": "Numérotation Préparation",
+      "delivery": "Bon de livraison",
+      "deliveryNumber": "Numérotation Livraison",
+      "invoice": "Facture",
+      "invoiceNumber": "Numérotation Facture",
+      "avoir": "Avoir",
+      "avoirNumber": "Numérotation Avoir",
+      "exitSlip": "Bon de sortie",
+      "exitSlipNumber": "Numérotation Sortie",
+      "returnSlip": "Bon de retour",
+      "returnSlipNumber": "Numérotation Retour",
+      "transferSlip": "Bon de transfert",
+      "transferSlipNumber": "Numérotation Transfert",
+      "client": "Client",
+      "clientNumber": "Numérotation Client"
+    },
+    "placeholders": {
+      "returnSlip": "BR",
+      "client": "CLI"
+    },
+    "actions": {
+      "save": "Enregistrer les paramètres",
+      "reset": "Réinitialiser"
+    }
+  },
+  "printing": {
+    "sections": {
+      "settings": "Libellé d'impression",
+      "options": "Options d'impression"
+    },
+    "fields": {
+      "command": "Commande",
+      "quote": "Devis",
+      "delivery": "Bon de livraison",
+      "invoice": "Facture",
+      "avoir": "Avoir",
+      "returnSlip": "Bon de retour",
+      "maxCounter": "Le maximum du compteur",
+      "ticketFormat": "Format Ticket"
+    },
+    "placeholders": {
+      "command": "Commande",
+      "quote": "Devis",
+      "delivery": "Bon de livraison",
+      "invoice": "Facture",
+      "avoir": "Avoir",
+      "returnSlip": "Bon de retour"
+    },
+    "options": {
+      "blToBs": "Imprimer BL ->BS",
+      "fcToBl": "Imprimer FC ->BL/FC",
+      "ticketCounter": "Numéro ticket avec compteur"
+    }
+  },
+  "fiscal": {
+    "sections": {
+      "article": "Préfixe Article",
+      "taxes": "Taxe Fixe"
+    },
+    "fields": {
+      "articleReference": "Référence Article",
+      "transportTax": "Taxe de transport %",
+      "fodecTax": "Taxe FODEC %",
+      "tpeTax": "Taxe TPE %",
+      "fiscalStamp": "Timbre Fiscal"
+    },
+    "actions": {
+      "save": "Enregistrer la configuration fiscale",
+      "reset": "Réinitialiser"
+    }
+  },
+  "security": {
+    "sections": {
+      "password": "Changer le mot de passe"
+    },
+    "description": "Pour des raisons de sécurité, veuillez saisir votre mot de passe actuel pour confirmer les modifications.",
+    "fields": {
+      "currentPassword": "Mot de passe actuel",
+      "newPassword": "Nouveau mot de passe",
+      "confirmPassword": "Confirmer le mot de passe"
+    },
+    "placeholders": {
+      "currentPassword": "Saisissez votre mot de passe actuel",
+      "newPassword": "Minimum 8 caractères",
+      "confirmPassword": "Confirmez le nouveau mot de passe"
+    },
+    "requirements": {
+      "title": "Exigences du mot de passe :",
+      "length": "Au moins 8 caractères",
+      "uppercase": "Au moins une lettre majuscule",
+      "lowercase": "Au moins une lettre minuscule",
+      "number": "Au moins un chiffre",
+      "special": "Au moins un caractère spécial (@$!%*?&)"
+    },
+    "errors": {
+      "passwordMismatch": "Les mots de passe ne correspondent pas"
+    },
+    "actions": {
+      "changePassword": "Changer le mot de passe",
+      "reset": "Annuler"
+    }
+  },
+  "roles": {
+    "sections": {
+      "management": "Gestion des rôles"
+    },
+    "description": "Gérez les rôles et permissions des utilisateurs de votre entreprise.",
+    "placeholder": "Contenu de gestion des rôles à implémenter",
+    "actions": {
+      "save": "Enregistrer les rôles",
+      "reset": "Réinitialiser"
+    }
+  },
+  "compte": {
+    "title": "Gestion des Comptes Bancaires",
+    "subtitle": "Gérez tous vos comptes bancaires et moyens de paiement",
+    "fields": {
+      "accountNumber": "Numéro de compte",
+      "nomAccompagnon": "Nom Accompagnon",
+      "bank": "Banque",
+      "accountType": "Type de compte",
+      "status": "Statut",
+      "createdAt": "Date de création",
+      "updatedAt": "Dernière modification",
+      "balance": "Solde",
+      "currency": "Devise",
+      "iban": "IBAN",
+      "bic": "BIC/SWIFT",
+      "accountHolder": "Titulaire du compte"
+    },
+    "accountTypes": {
+      "compte_bancaire": "Compte Bancaire",
+      "caisse": "Caisse",
+      "courant": "Compte Courant",
+      "epargne": "Compte Épargne",
+      "depot": "Compte Dépôt"
+    },
+    "placeholders": {
+      "accountNumber": "Saisir le numéro de compte",
+      "nomAccompagnon": "Saisir le nom de l'accompagnon",
+      "search": "Rechercher un compte...",
+      "selectBank": "Sélectionner une banque",
+      "iban": "TN59 1234 5678 9012 3456 7890 12",
+      "bic": "BICTTNTT",
+      "accountHolder": "Nom du titulaire"
+    },
+    "modal": {
+      "createTitle": "Créer un nouveau compte",
+      "editTitle": "Modifier le compte",
+      "viewTitle": "Détails du compte",
+      "sections": {
+        "basicInfo": "Informations de base",
+        "bankInfo": "Informations bancaires",
+        "additionalInfo": "Informations supplémentaires"
+      }
+    },
+    "actions": {
+      "newCompte": "Nouveau Compte",
+      "activate": "Activer",
+      "deactivate": "Désactiver",
+      "viewTransactions": "Voir Transactions",
+      "addTransaction": "Ajouter Transaction",
+      "exportData": "Exporter Données"
+    },
+    "messages": {
+      "createSuccess": "Compte créé avec succès",
+      "updateSuccess": "Compte modifié avec succès",
+      "deleteSuccess": "Compte supprimé avec succès",
+      "deleteConfirm": "Êtes-vous sûr de vouloir supprimer ce compte ?",
+      "duplicateSuccess": "Compte dupliqué avec succès",
+      "statusChanged": "Statut modifié avec succès",
+      "balanceUpdated": "Solde mis à jour"
+    }
+  },
+  "transactions": {
+    "title": "Gestion des Transactions",
+    "subtitle": "Suivez et gérez toutes vos transactions financières",
+    "fields": {
+      "reference": "Référence",
+      "date": "Date",
+      "type": "Type",
+      "amount": "Montant",
+      "description": "Description",
+      "account": "Compte",
+      "category": "Catégorie",
+      "status": "Statut",
+      "paymentMethod": "Mode de paiement",
+      "recipient": "Bénéficiaire",
+      "sender": "Expéditeur",
+      "fees": "Frais",
+      "exchangeRate": "Taux de change",
+      "notes": "Notes"
+    },
+    "types": {
+      "income": "Recette",
+      "expense": "Dépense",
+      "transfer": "Virement",
+      "investment": "Investissement",
+      "loan": "Prêt"
+    },
+    "categories": {
+      "sales": "Ventes",
+      "purchases": "Achats",
+      "salary": "Salaire",
+      "rent": "Loyer",
+      "utilities": "Services publics",
+      "marketing": "Marketing",
+      "travel": "Voyage",
+      "office": "Bureau",
+      "other": "Autre"
+    },
+    "actions": {
+      "newTransaction": "Nouvelle Transaction",
+      "bulkImport": "Import en masse",
+      "reconcile": "Rapprocher",
+      "generateReport": "Générer Rapport"
+    }
+  },
+  "cloture": {
+    "title": "Clôture de Caisse",
+    "subtitle": "Effectuez la clôture quotidienne de vos opérations",
+    "fields": {
+      "date": "Date de clôture",
+      "caTTC": "CA TTC",
+      "totalHT": "Total HT",
+      "totalTax": "Total Taxes",
+      "recetteEspece": "Recette Espèce",
+      "recetteCheque": "Recette Chèque",
+      "montantCompte": "Montant Compté",
+      "ecartCaisse": "Écart Caisse",
+      "status": "Statut"
+    },
+    "status": {
+      "en_cours": "En Cours",
+      "cloturee": "Clôturée",
+      "validee": "Validée"
+    },
+    "actions": {
+      "effectuerCloture": "Effectuer Clôture",
+      "voirFiche": "Voir Fiche",
+      "imprimerFiche": "Imprimer Fiche",
+      "nouvelleCloture": "Nouvelle Clôture"
+    }
+  },
+  "rayon": {
+    "title": "Liste des Rayons",
+    "subtitle": "Gérez les rayons de votre catalogue produit",
+    "fields": {
+      "code": "Code",
+      "libelle": "Libellé",
+      "description": "Description",
+      "status": "Statut",
+      "articlesCount": "Nombre d'articles",
+      "createdAt": "Date de création",
+      "updatedAt": "Dernière modification"
+    },
+    "placeholders": {
+      "code": "Ex: RAY001",
+      "libelle": "Ex: Électronique",
+      "description": "Description du rayon",
+      "search": "Rechercher un rayon..."
+    },
+    "modal": {
+      "createTitle": "Créer un nouveau rayon",
+      "editTitle": "Modifier le rayon:",
+      "viewTitle": "Détails du rayon:",
+      "sections": {
+        "basicInfo": "Informations de base",
+        "statistics": "Statistiques"
+      }
+    },
+    "messages": {
+      "createSuccess": "Rayon créé avec succès",
+      "updateSuccess": "Rayon modifié avec succès",
+      "deleteSuccess": "Rayon supprimé avec succès",
+      "deleteConfirm": "Êtes-vous sûr de vouloir supprimer ce rayon ?",
+      "duplicateSuccess": "Rayon dupliqué avec succès",
+      "statusChanged": "Statut modifié avec succès"
+    },
+    "actions": {
+      "newRayon": "Nouveau Rayon",
+      "activate": "Activer",
+      "deactivate": "Désactiver"
+    }
+  },
+  "taxe": {
+    "title": "Liste des Taxes",
+    "subtitle": "Gérez les taxes et paramètres fiscaux de votre système",
+    "fields": {
+      "code": "Code",
+      "libelle": "Libellé",
+      "description": "Description",
+      "status": "Statut",
+      "createdAt": "Date de création",
+      "updatedAt": "Dernière modification",
+      "tvaAchat": "TVA Achat",
+      "tvaVente": "TVA Vente",
+      "droitCons": "Droit Cons.",
+      "fodecAchat": "FODEC Achat",
+      "fodecVente": "FODEC Vente",
+      "tpeAchat": "TPE Achat",
+      "ecoDef": "Eco-Déf",
+      "prixTtcSt": "Prix TTC S.T",
+      "transportHt": "Transport HT",
+      "prixRevTtc": "Prix Rev.TTC",
+      "escompte": "Escompte",
+      "prixNetTtc": "Prix Net TTC",
+      "prixNetSiGrat": "Prix Net Si Grat.",
+      "toleranceVente": "Tolérance Vente",
+      "horsFact": "Hors FACT"
+    },
+    "labels": {
+      "achat": "Achat",
+      "vente": "Vente"
+    },
+    "placeholders": {
+      "code": "Ex: TVA001",
+      "libelle": "Ex: TVA Standard",
+      "description": "Description de la taxe",
+      "search": "Rechercher une taxe..."
+    },
+    "modal": {
+      "createTitle": "Créer une nouvelle taxe",
+      "editTitle": "Modifier la taxe:",
+      "viewTitle": "Détails de la taxe:",
+      "sections": {
+        "basicInfo": "Informations de base",
+        "tva": "Configuration TVA",
+        "rates": "Taux de taxation",
+        "prices": "Configuration des prix",
+        "options": "Options avancées"
+      }
+    },
+    "messages": {
+      "createSuccess": "Taxe créée avec succès",
+      "updateSuccess": "Taxe modifiée avec succès",
+      "deleteSuccess": "Taxe supprimée avec succès",
+      "deleteConfirm": "Êtes-vous sûr de vouloir supprimer cette taxe ?",
+      "duplicateSuccess": "Taxe dupliquée avec succès",
+      "statusChanged": "Statut modifié avec succès"
+    },
+    "actions": {
+      "newTaxe": "Nouvelle Taxe",
+      "activate": "Activer",
+      "deactivate": "Désactiver"
+    }
+  },
+  "famille": {
+    "title": "Liste des Familles",
+    "subtitle": "Gérez les familles de produits de votre catalogue",
+    "fields": {
+      "code": "Code",
+      "libelle": "Libellé",
+      "description": "Description",
+      "status": "Statut",
+      "createdAt": "Date de création",
+      "updatedAt": "Dernière modification",
+      "sousFamillesCount": "Nb Sous-Familles",
+      "articlesCount": "Nb Articles",
+      "image": "Image"
+    },
+    "labels": {
+      "sousFamilles": "sous-familles",
+      "articles": "articles"
+    },
+    "placeholders": {
+      "code": "Ex: FAM001",
+      "libelle": "Ex: Électronique",
+      "description": "Description de la famille",
+      "image": "URL de l'image",
+      "search": "Rechercher une famille..."
+    },
+    "modal": {
+      "createTitle": "Créer une nouvelle famille",
+      "editTitle": "Modifier la famille:",
+      "viewTitle": "Détails de la famille:",
+      "sections": {
+        "basicInfo": "Informations de base",
+        "statistics": "Statistiques"
+      }
+    },
+    "messages": {
+      "createSuccess": "Famille créée avec succès",
+      "updateSuccess": "Famille modifiée avec succès",
+      "deleteSuccess": "Famille supprimée avec succès",
+      "deleteConfirm": "Êtes-vous sûr de vouloir supprimer cette famille ?",
+      "duplicateSuccess": "Famille dupliquée avec succès",
+      "statusChanged": "Statut modifié avec succès"
+    },
+    "actions": {
+      "newFamille": "Nouvelle Famille",
+      "activate": "Activer",
+      "deactivate": "Désactiver",
+      "viewSousFamilles": "Voir Sous-Familles"
+    }
+  },
+  "article": {
+    "main": {
+      "title": "Gestion des Articles",
+      "subtitle": "Gérez et organisez vos articles de stock"
+    },
+    "dashboard": {
+      "title": "Tableau de Bord Articles",
+      "subtitle": "Aperçu rapide de vos articles et statistiques",
+      "viewStats": "Voir les Statistiques"
+    },
+    "quickActions": {
+      "create": {
+        "title": "Créer un Article",
+        "description": "Ajouter un nouvel article au stock"
+      },
+      "import": {
+        "title": "Importer des Articles",
+        "description": "Importer plusieurs articles depuis un fichier"
+      },
+      "export": {
+        "title": "Exporter des Articles",
+        "description": "Exporter les données d'articles vers un fichier"
+      },
+      "search": {
+        "title": "Rechercher des Articles",
+        "description": "Rechercher et filtrer dans les articles"
+      }
+    },
+    "breadcrumb": {
+      "home": "Articles",
+      "create": "Créer un Article",
+      "edit": "Modifier l'Article",
+      "stats": "Statistiques",
+      "import": "Importer",
+      "export": "Exporter",
+      "search": "Rechercher"
+    },
+    "fields": {
+      "codeBarres": "Code-barres",
+      "referenceInterne": "Référence interne",
+      "designation": "Désignation",
+      "rayon": "Rayon",
+      "famille": "Famille",
+      "sousFamille": "Sous-famille",
+      "gamme": "Gamme",
+      "marque": "Marque",
+      "prixAchat": "Prix d'achat",
+      "prixVente": "Prix de vente",
+      "prixTTC": "Prix TTC",
+      "tauxTVA": "Taux TVA",
+      "stock": "Stock",
+      "stockMin": "Stock minimum",
+      "stockMax": "Stock maximum",
+      "poidsBrut": "Poids brut",
+      "poidsNet": "Poids net",
+      "status": "Statut",
+      "horsStock": "Hors stock",
+      "compose": "Composé",
+      "articleSoutenu": "Article soutenu",
+      "fabrication": "Fabrication",
+      "tvaAchat": "TVA achat",
+      "tvaVente": "TVA vente",
+      "classification": "Classification",
+      "options": "Options"
+    },
+    "form": {
+      "createTitle": "Créer un nouvel article",
+      "editTitle": "Modifier l'article",
+      "createSubtitle": "Ajouter un nouvel article au catalogue",
+      "editSubtitle": "Modifier les détails de l'article",
+      "steps": {
+        "basicInfo": "Informations de base",
+        "classification": "Classification",
+        "pricing": "Tarification",
+        "inventory": "Inventaire",
+        "options": "Options"
+      },
+      "sections": {
+        "articleOptions": "Options de l'article"
+      },
+      "summary": {
+        "title": "Résumé de l'article"
+      }
+    },
+    "list": {
+      "title": "Liste des articles",
+      "subtitle": "Gérer et afficher tous les articles"
+    },
+    "placeholders": {
+      "search": "Rechercher des articles...",
+      "codeBarres": "Saisir le code-barres",
+      "referenceInterne": "Saisir la référence interne",
+      "designation": "Saisir la description du produit",
+      "marque": "Saisir le nom de la marque",
+      "famille": "Choisir une famille",
+      "sousFamille": "Choisir une sous-famille"
+    },
+    "validation": {
+      "referenceRequired": "La référence interne est requise",
+      "designationRequired": "La désignation est requise",
+      "codeBarresRequired": "Le code-barres est requis",
+      "prixVenteRequired": "Le prix de vente est requis et doit être supérieur à zéro",
+      "stockMaxInvalid": "Le stock maximum doit être supérieur ou égal au stock minimum"
+    },
+    "helpers": {
+      "prixTTCCalculated": "Le prix TTC est calculé automatiquement",
+      "stockMin": "Seuil minimum pour alerte de stock faible",
+      "stockMax": "Limite maximale autorisée pour le stock",
+      "horsStock": "Produit non disponible en stock",
+      "compose": "Produit composé de plusieurs éléments",
+      "articleSoutenu": "Produit soutenu ou promotionnel",
+      "fabrication": "Produit fabriqué en interne",
+      "codeBarresAutoGenerated": "Code à barres généré automatiquement ou vous pouvez en générer un nouveau"
+    },
+    "alerts": {
+      "lowStock": "Stock faible"
+    },
+    "badges": {
+      "horsStock": "Hors stock",
+      "soutenu": "Soutenu",
+      "compose": "Composé",
+      "fabrication": "Fabrication"
+    },
+    "actions": {
+      "deactivate": "Désactiver",
+      "activate": "Activer",
+      "generate": "Générer"
+    },
+    "options": {
+      "rayon": {
+        "electronique": "Électronique",
+        "vetements": "Vêtements",
+        "alimentaire": "Alimentaire",
+        "cosmetiques": "Cosmétiques",
+        "meubles": "Meubles"
+      },
+      "gamme": {
+        "economique": "Économique",
+        "standard": "Standard",
+        "premium": "Premium",
+        "luxe": "Luxe"
+      },
+      "famille": {
+        "electronique": {
+          "telephones": "Téléphones",
+          "ordinateurs": "Ordinateurs",
+          "accessoires": "Accessoires"
+        },
+        "vetements": {
+          "hauts": "Hauts",
+          "bas": "Bas",
+          "chaussures": "Chaussures"
+        },
+        "alimentaire": {
+          "laitiers": "Produits Laitiers",
+          "viandes": "Viandes",
+          "legumes": "Légumes"
+        },
+        "cosmetiques": {
+          "soinsVisage": "Soins Visage",
+          "parfums": "Parfums",
+          "maquillage": "Maquillage"
+        },
+        "meubles": {
+          "mobilierBureau": "Mobilier Bureau",
+          "salon": "Salon",
+          "chambre": "Chambre"
+        }
+      },
+      "sousFamille": {
+        "telephones": {
+          "smartphones": "Smartphones",
+          "fixes": "Téléphones Fixes",
+          "accessoires": "Accessoires Téléphone"
+        },
+        "ordinateurs": {
+          "portables": "Ordinateurs Portables",
+          "bureautique": "Ordinateurs Bureau",
+          "tablettes": "Tablettes"
+        },
+        "accessoires": {
+          "cables": "Câbles",
+          "chargeurs": "Chargeurs",
+          "etuis": "Étuis"
+        },
+        "hauts": {
+          "tshirts": "T-shirts",
+          "chemises": "Chemises",
+          "pulls": "Pulls"
+        },
+        "bas": {
+          "jeans": "Jeans",
+          "pantalons": "Pantalons",
+          "shorts": "Shorts"
+        },
+        "chaussures": {
+          "baskets": "Baskets",
+          "ville": "Chaussures de Ville",
+          "sandales": "Sandales"
+        },
+        "laitiers": {
+          "yaourts": "Yaourts",
+          "fromages": "Fromages",
+          "lait": "Lait"
+        },
+        "viandes": {
+          "boeuf": "Bœuf",
+          "porc": "Porc",
+          "volaille": "Volaille"
+        },
+        "legumes": {
+          "frais": "Légumes Frais",
+          "surgeles": "Légumes Surgelés",
+          "conserves": "Conserves"
+        },
+        "soinsVisage": {
+          "cremes": "Crèmes",
+          "serums": "Sérums",
+          "nettoyants": "Nettoyants"
+        },
+        "parfums": {
+          "femme": "Parfums Femme",
+          "homme": "Parfums Homme",
+          "mixte": "Parfums Mixte"
+        },
+        "maquillage": {
+          "fondTeint": "Fond de Teint",
+          "rougeLevres": "Rouge à Lèvres",
+          "mascara": "Mascara"
+        },
+        "mobilierBureau": {
+          "chaises": "Chaises",
+          "bureaux": "Bureaux",
+          "armoires": "Armoires"
+        },
+        "salon": {
+          "canapes": "Canapés",
+          "fauteuils": "Fauteuils",
+          "tablesBasses": "Tables Basses"
+        },
+        "chambre": {
+          "lits": "Lits",
+          "commodes": "Commodes",
+          "tablesChevet": "Tables de Chevet"
+        }
+      }
+    }
+  },
+  "gamme": {
+    "title": "Liste des Gammes",
+    "subtitle": "Gérez les gammes de produits de votre catalogue",
+    "fields": {
+      "name": "Nom",
+      "status": "Statut",
+      "createdAt": "Date de création",
+      "updatedAt": "Dernière modification",
+      "articlesCount": "Nombre d'articles"
+    },
+    "placeholders": {
+      "name": "Ex: Premium",
+      "search": "Rechercher une gamme..."
+    },
+    "modal": {
+      "createTitle": "Créer une nouvelle gamme",
+      "editTitle": "Modifier la gamme:",
+      "viewTitle": "Détails de la gamme:",
+      "sections": {
+        "basicInfo": "Informations de base",
+        "statistics": "Statistiques"
+      }
+    },
+    "messages": {
+      "createSuccess": "Gamme créée avec succès",
+      "updateSuccess": "Gamme modifiée avec succès",
+      "deleteSuccess": "Gamme supprimée avec succès",
+      "deleteConfirm": "Êtes-vous sûr de vouloir supprimer cette gamme ?",
+      "duplicateSuccess": "Gamme dupliquée avec succès",
+      "statusChanged": "Statut modifié avec succès"
+    },
+    "actions": {
+      "newGamme": "Nouvelle Gamme",
+      "activate": "Activer",
+      "deactivate": "Désactiver"
+    }
+  },
+  "marque": {
+    "title": "Liste des Marques",
+    "subtitle": "Gérez les marques de votre catalogue produit",
+    "fields": {
+      "name": "Nom",
+      "status": "Statut",
+      "createdAt": "Date de création",
+      "updatedAt": "Dernière modification",
+      "articlesCount": "Nombre d'articles"
+    },
+    "placeholders": {
+      "name": "Ex: Samsung",
+      "search": "Rechercher une marque..."
+    },
+    "modal": {
+      "createTitle": "Créer une nouvelle marque",
+      "editTitle": "Modifier la marque:",
+      "viewTitle": "Détails de la marque:",
+      "sections": {
+        "basicInfo": "Informations de base",
+        "statistics": "Statistiques"
+      }
+    },
+    "messages": {
+      "createSuccess": "Marque créée avec succès",
+      "updateSuccess": "Marque modifiée avec succès",
+      "deleteSuccess": "Marque supprimée avec succès",
+      "deleteConfirm": "Êtes-vous sûr de vouloir supprimer cette marque ?",
+      "duplicateSuccess": "Marque dupliquée avec succès",
+      "statusChanged": "Statut modifié avec succès"
+    },
+    "actions": {
+      "newMarque": "Nouvelle Marque",
+      "activate": "Activer",
+      "deactivate": "Désactiver"
+    }
+  },
+  "depot": {
+    "title": "Gestion des Dépôts",
+    "subtitle": "Gérez vos dépôts comptoir et véhicules efficacement",
+    "newDepot": "Nouveau Dépôt",
+    "editDepot": "Modifier le Dépôt",
+    "typeDepot": "Type de Dépôt",
+    "comptoir": "Comptoir",
+    "vehicule": "Véhicule",
+    "libelle": "Libellé",
+    "dossier": "Dossier",
+    "depotSource": "Dépôt Source",
+    "clientEcart": "Client (Écart)",
+    "prixBSBR": "Prix BS/BR",
+    "prixVente": "Prix de Vente",
+    "tarif": "Tarif",
+    "adresse": "Adresse",
+    "idVeh": "ID Véhicule",
+    "typeDepotVehicule": "Type Dépôt Véhicule"
+  },
+  "caissier": {
+    "title": "Gestion des Caissiers",
+    "subtitle": "Gérez les caissiers et leurs affectations",
+    "newCaissier": "Nouveau Caissier",
+    "modify": "Modifier Caissier",
+    "nom": "Nom",
+    "prenom": "Prénom",
+    "poste": "Poste",
+    "telephone": "Téléphone",
+    "email": "Email",
+    "dateEmbauche": "Date d'Embauche",
+    "salaire": "Salaire",
+    "selectCaissiers": "Sélectionner des caissiers",
+    "chooseCaissiers": "Choisir des caissiers existants",
+    "createNew": "Créer Nouveau Caissier",
+    "createNewTitle": "Créer un Nouveau Caissier",
+    "selectedCount": "Caissiers sélectionnés ({{count}}):",
+    "assigned": "Caissiers Assignés ({{count}})",
+    "noAssigned": "Aucun caissier assigné",
+    "management": "Gestion des Caissiers"
+  },
+  "tictaac": {
+    "title": "Connexion TICTAAC PRO",
+    "login": "Login TICTAAC PRO",
+    "password": "Mot de passe TICTAAC PRO",
+    "send": "Envoyer vers TICTAAC PRO",
+    "success": "Données envoyées vers TICTAAC PRO avec succès!"
+  },
+  "vehicle": {
+    "info": "Informations Véhicule",
+    "details": "Détails du Véhicule"
+  },
+  "message": {
+    "confirmDelete": "Êtes-vous sûr de vouloir supprimer cet élément ?",
+    "saveSuccess": "Enregistrement effectué avec succès",
+    "deleteSuccess": "Suppression effectuée avec succès",
+    "updateSuccess": "Mise à jour effectuée avec succès",
+    "createSuccess": "Création effectuée avec succès",
+    "error": "Une erreur est survenue",
+    "noData": "Aucune donnée disponible",
+    "loading": "Chargement en cours..."
+  },
+  "invoice": {
+    "dashboard": {
+      "title": "Gestion des Factures",
+      "subtitle": "Gérez vos factures, suivez les paiements et analysez vos revenus",
+      "viewStats": "Voir les statistiques"
+    },
+    "breadcrumb": {
+      "home": "Factures",
+      "create": "Nouvelle facture",
+      "edit": "Modifier la facture",
+      "view": "Détails de la facture",
+      "stats": "Statistiques",
+      "import": "Importation",
+      "export": "Exportation",
+      "search": "Recherche avancée"
+    },
+    "quickActions": {
+      "create": {
+        "title": "Nouvelle Facture",
+        "description": "Créer une nouvelle facture pour un client"
+      },
+      "import": {
+        "title": "Importer des Factures",
+        "description": "Importer en masse depuis Excel ou CSV"
+      },
+      "search": {
+        "title": "Recherche Avancée",
+        "description": "Rechercher avec des filtres détaillés"
+      },
+      "stats": {
+        "title": "Statistiques",
+        "description": "Analyser vos performances de facturation"
+      }
+    },
+    "list": {
+      "title": "Liste des Factures",
+      "subtitle": "Gérez toutes vos factures en un seul endroit",
+      "search": {
+        "placeholder": "Rechercher par numéro, client ou email..."
+      },
+      "filter": {
+        "status": "Filtrer par statut"
+      }
+    },
+    "fields": {
+      "numeroFacture": "Numéro de facture",
+      "dateFacture": "Date de facture",
+      "dateEcheance": "Date d'échéance",
+      "client": "Client",
+      "clientNom": "Nom du client",
+      "clientEmail": "Email du client",
+      "clientAdresse": "Adresse du client",
+      "clientTelephone": "Téléphone du client",
+      "montantHT": "Montant HT",
+      "montantTVA": "Montant TVA",
+      "montantTTC": "Montant TTC",
+      "tauxTVA": "Taux TVA",
+      "remise": "Remise",
+      "status": "Statut",
+      "modePaiement": "Mode de paiement",
+      "observations": "Observations"
+    },
+    "status": {
+      "brouillon": "Brouillon",
+      "envoyee": "Envoyée",
+      "payee": "Payée",
+      "en_retard": "En retard",
+      "annulee": "Annulée"
+    },
+    "paymentMethods": {
+      "especes": "Espèces",
+      "carte": "Carte bancaire",
+      "virement": "Virement",
+      "cheque": "Chèque"
+    },
+    "articles": {
+      "designation": "Désignation",
+      "quantite": "Quantité",
+      "prixUnitaire": "Prix unitaire",
+      "montantHT": "Montant HT",
+      "tauxTVA": "TVA %",
+      "montantTVA": "Montant TVA",
+      "montantTTC": "Montant TTC"
+    },
+    "actions": {
+      "print": "Imprimer",
+      "email": "Envoyer par email",
+      "downloadPDF": "Télécharger PDF",
+      "duplicate": "Dupliquer",
+      "send": "Envoyer",
+      "markAsPaid": "Marquer comme payée",
+      "cancel": "Annuler la facture",
+      "saveAndSend": "Enregistrer et envoyer"
+    },
+    "form": {
+      "create": {
+        "title": "Nouvelle Facture"
+      },
+      "edit": {
+        "title": "Modifier la Facture"
+      },
+      "invoiceDetails": {
+        "title": "Détails de la facture"
+      },
+      "clientInfo": {
+        "title": "Informations client"
+      },
+      "selectClient": "Sélectionner un client",
+      "searchClient": "Rechercher un client...",
+      "articles": {
+        "title": "Articles de la facture",
+        "add": "Ajouter un article",
+        "selectArticle": "Sélectionner un article...",
+        "empty": "Aucun article ajouté pour le moment",
+        "addFirst": "Ajouter le premier article"
+      },
+      "summary": {
+        "title": "Récapitulatif"
+      },
+      "actions": {
+        "title": "Actions"
+      },
+      "observations": {
+        "placeholder": "Ajouter des observations ou notes spéciales..."
+      },
+      "tips": {
+        "title": "Conseils",
+        "autoCalculation": "Les montants sont calculés automatiquement en fonction des quantités et prix",
+        "clientSelection": "Sélectionnez un client existant ou saisissez de nouvelles informations",
+        "autoDueDate": "La date d'échéance est automatiquement fixée à 30 jours"
+      }
+    },
+    "view": {
+      "invoiceInfo": {
+        "title": "Informations de la facture"
+      },
+      "clientInfo": {
+        "title": "Informations client"
+      },
+      "articles": {
+        "title": "Articles facturés"
+      },
+      "summary": {
+        "title": "Récapitulatif des montants"
+      },
+      "quickActions": {
+        "title": "Actions rapides"
+      },
+      "history": {
+        "title": "Historique de la facture"
+      }
+    },
+    "history": {
+      "created": "Facture créée",
+      "sent": "Facture envoyée",
+      "paid": "Facture payée",
+      "cancelled": "Facture annulée"
+    },
+    "dialogs": {
+      "print": {
+        "title": "Imprimer la facture",
+        "message": "Voulez-vous imprimer cette facture ?"
+      },
+      "email": {
+        "title": "Envoyer par email",
+        "message": "Envoyer la facture à {email} ?"
+      }
+    },
+    "stats": {
+      "title": "Statistiques des Factures",
+      "period": "Période",
+      "year": "Année",
+      "export": "Exporter",
+      "invoices": "factures",
+      "periods": {
+        "3months": "3 derniers mois",
+        "6months": "6 derniers mois",
+        "1year": "1 an",
+        "2years": "2 ans"
+      },
+      "overview": {
+        "totalInvoices": "Total factures",
+        "totalRevenue": "Chiffre d'affaires",
+        "averageValue": "Valeur moyenne",
+        "paymentRate": "Taux de paiement"
+      },
+      "statusDistribution": {
+        "title": "Répartition par statut"
+      },
+      "paymentMethods": {
+        "title": "Modes de paiement"
+      },
+      "monthlyRevenue": {
+        "title": "Évolution mensuelle du chiffre d'affaires"
+      },
+      "topClients": {
+        "title": "Top 5 des clients"
+      }
+    },
+    "import": {
+      "title": "Importation des Factures",
+      "instructions": "Instructions d'importation",
+      "requiredFields": "Champs obligatoires",
+      "selectFile": "Sélectionner un fichier",
+      "uploadArea": {
+        "title": "Glissez-déposez votre fichier ici",
+        "subtitle": "ou cliquez pour sélectionner un fichier",
+        "formats": "Formats acceptés: .xlsx, .xls, .csv (Max: 10MB)"
+      },
+      "processing": "Traitement en cours...",
+      "results": {
+        "title": "Résultats de l'importation",
+        "total": "Total",
+        "success": "Succès",
+        "warnings": "Avertissements",
+        "errors": "Erreurs"
+      }
+    },
+    "search": {
+      "title": "Recherche Avancée des Factures",
+      "filters": "Filtres de recherche",
+      "results": "Résultats de recherche",
+      "noResults": "Aucune facture trouvée",
+      "resetFilters": "Réinitialiser les filtres",
+      "textSearch": "Recherche textuelle",
+      "dateRange": "Période",
+      "amountRange": "Fourchette de montant",
+      "quickFilters": "Filtres rapides"
+    }
+  }
+}

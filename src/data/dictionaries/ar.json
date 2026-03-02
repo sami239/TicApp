@@ -1,0 +1,1270 @@
+{
+  "navigation": {
+    "dashboards": "لوحات القيادة",
+    "crm": "إدارة علاقات العملاء",
+    "analytics": "تحليلات",
+    "eCommerce": "التجارة الإلكترونية",
+    "academy": "أكاديمية",
+    "logistics": "اللوجستية",
+    "frontPages": "الصفحات الأولى",
+    "landing": "الهبوط",
+    "pricing": "التسعير",
+    "payment": "قسط",
+    "checkout": "الدفع",
+    "helpCenter": "مركز المساعدة",
+    "appsPages": "التطبيقات والصفحات",
+    "apps": "تطبيقات",
+    "dashboard": "لوحة القيادة",
+    "products": "منتجات",
+    "list": "قائمة",
+    "add": "يضيف",
+    "category": "فئة",
+    "orders": "أوامر",
+    "details": "تفاصيل",
+    "customers": "العملاء",
+    "manageReviews": "إدارة المراجعات",
+    "referrals": "الإحالات",
+    "settings": "إعدادات",
+    "myCourses": "دوراتي",
+    "courseDetails": "تفاصيل الدورة",
+    "fleet": "أسطول",
+    "email": "البريد الإلكتروني",
+    "chat": "محادثة",
+    "calendar": "تقويم",
+    "kanban": "كانبان",
+    "invoice": "فاتورة",
+    "preview": "معاينة",
+    "edit": "يحرر",
+    "user": "المستعمل",
+    "view": "رأي",
+    "rolesPermissions": "الأدوار والأذونات",
+    "roles": "الأدوار",
+    "permissions": "أذونات",
+    "pages": "الصفحات",
+    "userProfile": "ملف تعريفي للمستخدم",
+    "accountSettings": "إعدادت الحساب",
+    "faq": "التعليمات",
+    "miscellaneous": "متفرقات",
+    "comingSoon": "قريبا",
+    "underMaintenance": "تحت الصيانة",
+    "pageNotFound404": "الصفحة غير موجودة - 404",
+    "notAuthorized401": "غير مصرح به - 401",
+    "authPages": "صفحات المصادقة",
+    "login": "تسجيل الدخول",
+    "loginV1": "تسجيل الدخول v1",
+    "loginV2": "تسجيل الدخول الإصدار 2",
+    "register": "يسجل",
+    "registerV1": "تسجيل الإصدار 1",
+    "registerV2": "تسجيل الإصدار 2",
+    "registerMultiSteps": "تسجيل متعدد الخطوات",
+    "verifyEmail": "التحقق من البريد الإلكتروني",
+    "verifyEmailV1": "التحقق من البريد الإلكتروني الإصدار 1",
+    "verifyEmailV2": "التحقق من البريد الإلكتروني الإصدار 2",
+    "forgotPassword": "هل نسيت كلمة السر",
+    "forgotPasswordV1": "نسيت كلمة المرور v1",
+    "forgotPasswordV2": "نسيت كلمة المرور v2",
+    "resetPassword": "إعادة تعيين كلمة المرور",
+    "resetPasswordV1": "إعادة تعيين كلمة المرور v1",
+    "resetPasswordV2": "إعادة تعيين كلمة المرور الإصدار 2",
+    "twoSteps": "خطوتين",
+    "twoStepsV1": "خطوتين v1",
+    "twoStepsV2": "خطوتان - الإصدار 2",
+    "wizardExamples": "أمثلة على المعالج",
+    "propertyListing": "قائمة الممتلكات",
+    "createDeal": "إنشاء صفقة",
+    "dialogExamples": "أمثلة الحوار",
+    "widgetExamples": "أمثلة القطعة",
+    "basic": "أساسي",
+    "advanced": "متقدم",
+    "statistics": "إحصائيات",
+    "actions": "أجراءات",
+    "formsAndTables": "النماذج والجداول",
+    "formLayouts": "تخطيطات النموذج",
+    "formValidation": "التحقق من صحة النموذج",
+    "formWizard": "معالج النماذج",
+    "reactTable": "جدول رد الفعل",
+    "formELements": "عناصر النماذج",
+    "muiTables": "جداول MUI",
+    "chartsMisc": "الرسوم البيانية ومتفرقات",
+    "charts": "الرسوم البيانية",
+    "recharts": "يعيد رسم الخرائط",
+    "apex": "ذروة",
+    "foundation": "مؤسسة",
+    "components": "عناصر",
+    "menuExamples": "أمثلة القائمة",
+    "raiseSupport": "رفع الدعم",
+    "documentation": "توثيق",
+    "others": "آحرون",
+    "itemWithBadge": "العنصر مع شارة",
+    "externalLink": "رابط خارجي",
+    "menuLevels": "مستويات القائمة",
+    "menuLevel2": "مستوى القائمة 2",
+    "menuLevel3": "مستوى القائمة 3",
+    "disabledMenu": "قائمة المعوقين",
+    "configuration": "الإعدادات",
+    "GestionArticle": "إدارة المواد",
+    "listeRayon": "قائمة الأقسام",
+    "listeTaxe": "قائمة الضرائب",
+    "listefamille": "قائمة العائلات",
+    "ficheArticle": "قائمة المواد",
+    "listeGamme": "قائمة النطاقات",
+    "listeMarque": "قائمة العلامات التجارية",
+    "GestionClients": "إدارة العملاء",
+    "listeClients": "قائمة العملاء",
+    "ListeFournisseur": "قائمة الموردين",
+    "listeVehicule": "قائمة المركبات",
+    "listeVehiculeAv": "قائمة المركبات المتقدمة",
+    "depense": "المصروفات",
+    "stock": "المخزون",
+    "stockParDepot": "المخزون حسب المستودع",
+    "facture": "الفواتير",
+    "documents": "الوثائق",
+    "depot": "إدارة المستودع",
+    "Cloture": "الإقفال",
+    "GestionBancaire": "الإدارة المصرفية",
+    "ListeBanque": "قائمة البنوك",
+    "ListeCompte": "قائمة الحسابات",
+    "Tresorerie": "الخزينة",
+    "transactions": "المعاملات",
+    "Supervision": "التحليل والإشراف",
+    "objectifs": "الأهداف",
+    "planification": "تقارير الزيارات",
+    "ajouterPlanning": "إدارة الجولات",
+    "clients": "دليل العملاء",
+    "ventesDoc": "المبيعات حسب السند",
+    "ventesArt": "المبيعات حسب الصنف",
+    "reglements": "المقبوضات",
+    "Finance": "المالية والبنوك",
+    "stockSession": "المخزون"
+  },
+  "users": {
+    "title": "إدارة المستخدمين",
+    "addUser": "إضافة مستخدم",
+    "editUser": "تعديل المستخدم",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "cancel": "إلغاء",
+    "admin": "مدير",
+    "user": "مستخدم",
+    "role": "الدور",
+    "avatar": "صورة الملف الشخصي (رابط)",
+    "designation": "المنصب",
+    "chips": {
+      "admin": "مدير",
+      "user": "مستخدم",
+      "active": "نشط"
+    },
+    "roles": {
+      "admin": "مدير",
+      "user": "مستخدم"
+    },
+    "stats": {
+      "projects": "المشاريع",
+      "tasks": "المهام",
+      "connections": "الاتصالات"
+    }
+  },
+  "profile": {
+    "prenom": "الاسم الأول",
+    "nom": "الاسم الكامل",
+    "socite": "الشركة",
+    "contact": "الاتصال",
+    "address": "العنوان",
+    "code_postal": "الرمز البريدي",
+    "country": "البلد",
+    "photo": {
+      "alt": "صورة الملف الشخصي",
+      "upload": "تحميل صورة جديدة",
+      "reset": "إعادة تعيين",
+      "restrictions": "الصيغ المسموحة: JPG، GIF أو PNG. الحد الأقصى للحجم: 800 كيلوبايت",
+      "company": "شركة",
+      "enterprise": "مؤسسة",
+      "connected": "متصل",
+      "since": "منذ",
+      "companyLogo": "شعار الشركة",
+      "profileBackground": "خلفية الملف الشخصي",
+      "contactInfo": "معلومات الاتصال",
+      "businessActivity": "النشاط التجاري",
+      "location": "الموقع",
+      "joiningDate": "تاريخ الانضمام",
+      "email": "البريد الإلكتروني",
+      "phone": "الهاتف",
+      "fax": "الفاكس",
+      "mobile": "الجوال",
+      "address": "العنوان",
+      "country": "البلد",
+      "city": "المدينة",
+      "website": "الموقع الإلكتروني",
+      "taxNumber": "الرقم الضريبي",
+      "companyId": "معرف الشركة",
+      "bankAccount": "الحساب المصرفي",
+      "bank": "البنك",
+      "financialResponsible": "المسؤول المالي",
+      "establishmentNumber": "رقم المنشأة",
+      "commercialRegister": "السجل التجاري",
+      "postalAccount": "الحساب البريدي",
+      "customsCode": "رمز الجمارك",
+      "marketOrigin": "أصل السوق",
+      "localAndExport": "السوق المحلي والتصدير"
+    },
+    "fields": {
+      "firstName": "الاسم الأول",
+      "lastName": "اسم العائلة",
+      "email": "عنوان البريد الإلكتروني",
+      "organization": "المنظمة",
+      "phone": "رقم الهاتف",
+      "address": "العنوان",
+      "state": "الولاية/المنطقة",
+      "postalCode": "الرمز البريدي",
+      "country": "البلد",
+      "languages": "اللغات",
+      "timezone": "المنطقة الزمنية",
+      "currency": "العملة"
+    },
+    "placeholders": {
+      "firstName": "أحمد",
+      "lastName": "محمد",
+      "email": "ahmed.mohamed@gmail.com",
+      "organization": "اسم شركتك",
+      "phone": "+966 11 123 4567",
+      "address": "123 شارع الملك فهد",
+      "state": "الرياض",
+      "postalCode": "12345"
+    },
+    "actions": {
+      "save": "حفظ التغييرات",
+      "reset": "إعادة تعيين"
+    }
+  },
+  "tabs": {
+    "company": "الشركة",
+    "contact": "الاتصال",
+    "address": "العنوان",
+    "legal": "قانوني",
+    "banking": "مصرفي",
+    "additional": "إضافي",
+    "security": "الأمان"
+  },
+  "company": {
+    "sections": {
+      "general": "معلومات عامة عن الشركة",
+      "contact": "تفاصيل الاتصال",
+      "address": "عنوان الشركة",
+      "legal": "المعلومات القانونية والضريبية",
+      "banking": "المعلومات المصرفية",
+      "additional": "معلومات إضافية"
+    },
+    "fields": {
+      "commercialName": "الاسم التجاري",
+      "commercialActivity": "النشاط التجاري",
+      "email": "عنوان البريد الإلكتروني",
+      "website": "الموقع الإلكتروني",
+      "id": "معرف الشركة",
+      "marketOrigin": "أصل السوق",
+      "phone": "الهاتف الثابت",
+      "gsm": "الهاتف المحمول",
+      "fax": "الفاكس",
+      "financialResponsible": "المسؤول المالي",
+      "address": "العنوان الكامل",
+      "city": "المدينة",
+      "country": "البلد",
+      "commercialRegister": "السجل التجاري",
+      "fiscalNumber": "الرقم الجبائي",
+      "vatCode": "رمز ضريبة القيمة المضافة",
+      "customsCode": "رمز الجمارك",
+      "categoryCode": "رمز الفئة",
+      "depositId": "معرف الإيداع",
+      "secondaryEstablishment": "رقم المؤسسة الثانوية",
+      "bankAccount": "الحساب المصرفي (IBAN)",
+      "bank": "البنك",
+      "postalAccount": "الحساب البريدي (CCP)",
+      "logo": "رابط الشعار"
+    },
+    "placeholders": {
+      "commercialName": "اسم شركتك",
+      "commercialActivity": "قطاع الأعمال",
+      "email": "contact@company.com",
+      "website": "https://www.company.com",
+      "id": "TC2025001",
+      "marketOrigin": "السوق المحلي والتصدير",
+      "phone": "+216 71 123 456",
+      "gsm": "+216 98 765 432",
+      "fax": "+216 71 123 457",
+      "financialResponsible": "أحمد بن سالم",
+      "address": "15 شارع الحبيب بورقيبة",
+      "city": "تونس",
+      "commercialRegister": "RC123456",
+      "fiscalNumber": "0123456789ABC",
+      "vatCode": "TN123456789",
+      "customsCode": "TN001234",
+      "categoryCode": "CAT001",
+      "depositId": "DEP789456",
+      "secondaryEstablishment": "ETAB2025",
+      "bankAccount": "TN59 1234 5678 9012 3456 7890 12",
+      "bank": "البنك العربي الدولي لتونس",
+      "postalAccount": "CCP 12345678",
+      "logo": "/images/logos/company-logo.png"
+    },
+    "actions": {
+      "save": "حفظ المعلومات",
+      "reset": "إعادة تعيين"
+    }
+  },
+  "security": {
+    "sections": {
+      "password": "تغيير كلمة المرور"
+    },
+    "description": "لأسباب أمنية، يرجى إدخال كلمة المرور الحالية لتأكيد التغييرات.",
+    "fields": {
+      "currentPassword": "كلمة المرور الحالية",
+      "newPassword": "كلمة المرور الجديدة",
+      "confirmPassword": "تأكيد كلمة المرور"
+    },
+    "placeholders": {
+      "currentPassword": "أدخل كلمة المرور الحالية",
+      "newPassword": "8 أحرف على الأقل",
+      "confirmPassword": "تأكيد كلمة المرور الجديدة"
+    },
+    "errors": {
+      "passwordMismatch": "كلمات المرور غير متطابقة"
+    },
+    "requirements": {
+      "title": "متطلبات كلمة المرور:",
+      "length": "8 أحرف على الأقل",
+      "uppercase": "حرف كبير واحد على الأقل",
+      "lowercase": "حرف صغير واحد على الأقل",
+      "number": "رقم واحد على الأقل",
+      "special": "رمز خاص واحد على الأقل (@$!%*?&)"
+    },
+    "actions": {
+      "changePassword": "تغيير كلمة المرور",
+      "reset": "إلغاء"
+    }
+  },
+  "userProfile": {
+    "tabs": {
+      "profile": "الملف الشخصي",
+      "teams": "الفرق",
+      "projects": "المشاريع",
+      "connections": "الاتصالات"
+    }
+  },
+  "account": {
+    "countries": {
+      "tunisia": "تونس",
+      "france": "فرنسا",
+      "algeria": "الجزائر",
+      "morocco": "المغرب",
+      "libya": "ليبيا",
+      "usa": "الولايات المتحدة",
+      "uk": "المملكة المتحدة",
+      "germany": "ألمانيا",
+      "spain": "إسبانيا",
+      "italy": "إيطاليا",
+      "canada": "كندا",
+      "australia": "أستراليا"
+    }
+  },
+  "profile": {
+    "photo": {
+      "alt": "شعار الشركة",
+      "upload": "تحميل شعار جديد",
+      "reset": "إعادة تعيين",
+      "restrictions": "الصيغ المدعومة: JPG، GIF أو PNG. الحد الأقصى للحجم: 800 كيلوبايت"
+    }
+  },
+  "tabs": {
+    "company": "الشركة",
+    "contact": "جهة الاتصال",
+    "address": "العنوان",
+    "legal": "قانوني",
+    "banking": "مصرفي",
+    "additional": "متنوع",
+    "documents": "ترقيم المستندات",
+    "fiscal": "التكوين الضريبي",
+    "security": "الأمان",
+    "roles": "إدارة الأدوار"
+  },
+  "company": {
+    "sections": {
+      "general": "المعلومات العامة للشركة",
+      "contact": "معلومات الاتصال",
+      "address": "عنوان الشركة"
+    },
+    "fields": {
+      "commercialName": "الاسم التجاري",
+      "commercialActivity": "النشاط التجاري",
+      "email": "عنوان البريد الإلكتروني",
+      "website": "الموقع الإلكتروني",
+      "id": "معرف الشركة",
+      "marketOrigin": "أصل السوق",
+      "phone": "الهاتف الثابت",
+      "gsm": "الهاتف المحمول",
+      "fax": "الفاكس",
+      "financialResponsible": "المسؤول المالي",
+      "address": "العنوان الكامل",
+      "city": "المدينة",
+      "country": "البلد",
+      "commercialRegister": "السجل التجاري",
+      "fiscalNumber": "الرقم الضريبي",
+      "vatCode": "رمز ضريبة القيمة المضافة",
+      "customsCode": "رمز الجمارك",
+      "categoryCode": "رمز الفئة",
+      "depositId": "معرف الإيداع",
+      "secondaryEstablishment": "رقم المؤسسة الثانوية",
+      "bankAccount": "الحساب المصرفي (IBAN)",
+      "bank": "البنك",
+      "postalAccount": "الحساب البريدي (CCP)",
+      "logo": "رابط الشعار"
+    },
+    "placeholders": {
+      "commercialName": "اسم شركتك",
+      "commercialActivity": "قطاع النشاط",
+      "email": "contact@company.com",
+      "website": "https://www.company.com",
+      "id": "TC2025001",
+      "marketOrigin": "السوق المحلي والتصدير",
+      "phone": "+216 71 123 456",
+      "gsm": "+216 98 765 432",
+      "fax": "+216 71 123 457",
+      "financialResponsible": "أحمد بن سالم",
+      "address": "15 شارع الحبيب بورقيبة",
+      "city": "تونس",
+      "commercialRegister": "RC123456",
+      "fiscalNumber": "0123456789ABC",
+      "vatCode": "TN123456789",
+      "customsCode": "TN001234",
+      "categoryCode": "CAT001",
+      "depositId": "DEP789456",
+      "secondaryEstablishment": "ETAB2025",
+      "bankAccount": "TN59 1234 5678 9012 3456 7890 12",
+      "bank": "البنك العربي الدولي لتونس",
+      "postalAccount": "CCP 12345678",
+      "logo": "/images/logos/company-logo.png"
+    },
+    "actions": {
+      "save": "حفظ المعلومات",
+      "reset": "إعادة تعيين"
+    }
+  },
+  "documents": {
+    "sections": {
+      "numbering": "بداية ترقيم المستندات"
+    },
+    "fields": {
+      "command": "الأمر",
+      "commandNumber": "ترقيم الأمر",
+      "quote": "العرض",
+      "quoteNumber": "ترقيم العرض",
+      "preparation": "إذن التحضير",
+      "preparationNumber": "ترقيم التحضير",
+      "delivery": "إذن التسليم",
+      "deliveryNumber": "ترقيم التسليم",
+      "invoice": "الفاتورة",
+      "invoiceNumber": "ترقيم الفاتورة",
+      "avoir": "إشعار دائن",
+      "avoirNumber": "ترقيم الإشعار الدائن",
+      "exitSlip": "إذن الخروج",
+      "exitSlipNumber": "ترقيم الخروج",
+      "returnSlip": "إذن الإرجاع",
+      "returnSlipNumber": "ترقيم الإرجاع",
+      "transferSlip": "إذن التحويل",
+      "transferSlipNumber": "ترقيم التحويل",
+      "client": "العميل",
+      "clientNumber": "ترقيم العميل"
+    },
+    "placeholders": {
+      "returnSlip": "BR",
+      "client": "CLI"
+    },
+    "actions": {
+      "save": "حفظ الإعدادات",
+      "reset": "إعادة تعيين"
+    }
+  },
+  "printing": {
+    "sections": {
+      "settings": "تسمية الطباعة",
+      "options": "خيارات الطباعة"
+    },
+    "fields": {
+      "command": "الأمر",
+      "quote": "العرض",
+      "delivery": "إذن التسليم",
+      "invoice": "الفاتورة",
+      "avoir": "إشعار دائن",
+      "returnSlip": "إذن الإرجاع",
+      "maxCounter": "الحد الأقصى للعداد",
+      "ticketFormat": "تنسيق التذكرة"
+    },
+    "placeholders": {
+      "command": "الأمر",
+      "quote": "العرض",
+      "delivery": "إذن التسليم",
+      "invoice": "الفاتورة",
+      "avoir": "إشعار دائن",
+      "returnSlip": "إذن الإرجاع"
+    },
+    "options": {
+      "blToBs": "طباعة BL ->BS",
+      "fcToBl": "طباعة FC ->BL/FC",
+      "ticketCounter": "رقم التذكرة مع العداد"
+    }
+  },
+  "fiscal": {
+    "sections": {
+      "article": "بادئة المقال",
+      "taxes": "الضريبة الثابتة"
+    },
+    "fields": {
+      "articleReference": "مرجع المقال",
+      "transportTax": "ضريبة النقل %",
+      "fodecTax": "ضريبة FODEC %",
+      "tpeTax": "ضريبة TPE %",
+      "fiscalStamp": "الطابع الضريبي"
+    },
+    "actions": {
+      "save": "حفظ التكوين الضريبي",
+      "reset": "إعادة تعيين"
+    }
+  },
+  "security": {
+    "sections": {
+      "password": "تغيير كلمة المرور"
+    },
+    "description": "لأسباب أمنية، يرجى إدخال كلمة المرور الحالية لتأكيد التغييرات.",
+    "fields": {
+      "currentPassword": "كلمة المرور الحالية",
+      "newPassword": "كلمة المرور الجديدة",
+      "confirmPassword": "تأكيد كلمة المرور"
+    },
+    "placeholders": {
+      "currentPassword": "أدخل كلمة المرور الحالية",
+      "newPassword": "8 أحرف على الأقل",
+      "confirmPassword": "تأكيد كلمة المرور الجديدة"
+    },
+    "requirements": {
+      "title": "متطلبات كلمة المرور:",
+      "length": "8 أحرف على الأقل",
+      "uppercase": "حرف كبير واحد على الأقل",
+      "lowercase": "حرف صغير واحد على الأقل",
+      "number": "رقم واحد على الأقل",
+      "special": "رمز خاص واحد على الأقل (@$!%*?&)"
+    },
+    "errors": {
+      "passwordMismatch": "كلمات المرور غير متطابقة"
+    },
+    "actions": {
+      "changePassword": "تغيير كلمة المرور",
+      "reset": "إلغاء"
+    }
+  },
+  "roles": {
+    "sections": {
+      "management": "إدارة الأدوار"
+    },
+    "description": "إدارة أدوار وصلاحيات مستخدمي شركتك.",
+    "placeholder": "محتوى إدارة الأدوار المراد تنفيذه",
+    "actions": {
+      "save": "حفظ الأدوار",
+      "reset": "إعادة تعيين"
+    }
+  },
+  "rayon": {
+    "title": "قائمة الأقسام",
+    "subtitle": "إدارة أقسام كتالوج المنتجات الخاص بك",
+    "fields": {
+      "code": "الرمز",
+      "libelle": "التسمية",
+      "description": "الوصف",
+      "status": "الحالة",
+      "articlesCount": "عدد المقالات",
+      "createdAt": "تاريخ الإنشاء",
+      "updatedAt": "آخر تحديث"
+    },
+    "placeholders": {
+      "code": "مثال: RAY001",
+      "libelle": "مثال: الإلكترونيات",
+      "description": "وصف القسم",
+      "search": "البحث عن قسم..."
+    },
+    "modal": {
+      "createTitle": "إنشاء قسم جديد",
+      "editTitle": "تعديل القسم:",
+      "viewTitle": "تفاصيل القسم:",
+      "sections": {
+        "basicInfo": "المعلومات الأساسية",
+        "statistics": "الإحصائيات"
+      }
+    },
+    "messages": {
+      "createSuccess": "تم إنشاء القسم بنجاح",
+      "updateSuccess": "تم تحديث القسم بنجاح",
+      "deleteSuccess": "تم حذف القسم بنجاح",
+      "deleteConfirm": "هل أنت متأكد من أنك تريد حذف هذا القسم؟",
+      "duplicateSuccess": "تم نسخ القسم بنجاح",
+      "statusChanged": "تم تغيير الحالة بنجاح"
+    },
+    "actions": {
+      "newRayon": "قسم جديد",
+      "activate": "تفعيل",
+      "deactivate": "إلغاء التفعيل"
+    },
+    "labels": {
+      "articles": "مقالات"
+    }
+  },
+  "taxe": {
+    "title": "قائمة الضرائب",
+    "subtitle": "إدارة الضرائب والمعاملات المالية لنظامك",
+    "fields": {
+      "code": "الرمز",
+      "libelle": "التسمية",
+      "description": "الوصف",
+      "status": "الحالة",
+      "createdAt": "تاريخ الإنشاء",
+      "updatedAt": "آخر تحديث",
+      "tvaAchat": "ضريبة القيمة المضافة - شراء",
+      "tvaVente": "ضريبة القيمة المضافة - بيع",
+      "droitCons": "رسم الاستهلاك",
+      "fodecAchat": "فوديك - شراء",
+      "fodecVente": "فوديك - بيع",
+      "tpeAchat": "ضريبة المؤسسات الصغيرة - شراء",
+      "ecoDef": "الدفاع البيئي",
+      "prixTtcSt": "السعر شامل الضريبة س.ت",
+      "transportHt": "النقل بدون ضريبة",
+      "prixRevTtc": "سعر البيع شامل الضريبة",
+      "escompte": "الخصم",
+      "prixNetTtc": "السعر الصافي شامل الضريبة",
+      "prixNetSiGrat": "السعر الصافي إذا مجاني",
+      "toleranceVente": "تسامح البيع",
+      "horsFact": "خارج الفاتورة"
+    },
+    "labels": {
+      "achat": "شراء",
+      "vente": "بيع"
+    },
+    "placeholders": {
+      "code": "مثال: TVA001",
+      "libelle": "مثال: ضريبة القيمة المضافة الأساسية",
+      "description": "وصف الضريبة",
+      "search": "البحث عن ضريبة..."
+    },
+    "modal": {
+      "createTitle": "إنشاء ضريبة جديدة",
+      "editTitle": "تعديل الضريبة:",
+      "viewTitle": "تفاصيل الضريبة:",
+      "sections": {
+        "basicInfo": "المعلومات الأساسية",
+        "tva": "إعدادات ضريبة القيمة المضافة",
+        "rates": "معدلات الضرائب",
+        "prices": "إعدادات الأسعار",
+        "options": "خيارات متقدمة"
+      }
+    },
+    "messages": {
+      "createSuccess": "تم إنشاء الضريبة بنجاح",
+      "updateSuccess": "تم تحديث الضريبة بنجاح",
+      "deleteSuccess": "تم حذف الضريبة بنجاح",
+      "deleteConfirm": "هل أنت متأكد من أنك تريد حذف هذه الضريبة؟",
+      "duplicateSuccess": "تم نسخ الضريبة بنجاح",
+      "statusChanged": "تم تغيير الحالة بنجاح"
+    },
+    "actions": {
+      "newTaxe": "ضريبة جديدة",
+      "activate": "تفعيل",
+      "deactivate": "إلغاء التفعيل"
+    }
+  },
+  "famille": {
+    "title": "قائمة العائلات",
+    "subtitle": "إدارة عائلات المنتجات في الكتالوج الخاص بك",
+    "fields": {
+      "code": "الرمز",
+      "libelle": "التسمية",
+      "description": "الوصف",
+      "status": "الحالة",
+      "createdAt": "تاريخ الإنشاء",
+      "updatedAt": "آخر تحديث",
+      "sousFamillesCount": "عدد العائلات الفرعية",
+      "articlesCount": "عدد المقالات",
+      "image": "الصورة"
+    },
+    "labels": {
+      "sousFamilles": "عائلات فرعية",
+      "articles": "مقالات"
+    },
+    "placeholders": {
+      "code": "مثال: FAM001",
+      "libelle": "مثال: الإلكترونيات",
+      "description": "وصف العائلة",
+      "image": "رابط الصورة",
+      "search": "البحث عن عائلة..."
+    },
+    "modal": {
+      "createTitle": "إنشاء عائلة جديدة",
+      "editTitle": "تعديل العائلة:",
+      "viewTitle": "تفاصيل العائلة:",
+      "sections": {
+        "basicInfo": "المعلومات الأساسية",
+        "statistics": "الإحصائيات"
+      }
+    },
+    "messages": {
+      "createSuccess": "تم إنشاء العائلة بنجاح",
+      "updateSuccess": "تم تحديث العائلة بنجاح",
+      "deleteSuccess": "تم حذف العائلة بنجاح",
+      "deleteConfirm": "هل أنت متأكد من أنك تريد حذف هذه العائلة؟",
+      "duplicateSuccess": "تم نسخ العائلة بنجاح",
+      "statusChanged": "تم تغيير الحالة بنجاح"
+    },
+    "actions": {
+      "newFamille": "عائلة جديدة",
+      "activate": "تفعيل",
+      "deactivate": "إلغاء التفعيل",
+      "viewSousFamilles": "عرض العائلات الفرعية"
+    }
+  },
+  "sousFamille": {
+    "title": "قائمة العائلات الفرعية",
+    "subtitle": "إدارة العائلات الفرعية للمنتجات في الكتالوج الخاص بك",
+    "fields": {
+      "code": "الرمز",
+      "libelle": "التسمية",
+      "description": "الوصف",
+      "status": "الحالة",
+      "createdAt": "تاريخ الإنشاء",
+      "updatedAt": "آخر تحديث",
+      "famille": "العائلة",
+      "articlesCount": "عدد المقالات",
+      "image": "الصورة"
+    },
+    "labels": {
+      "articles": "مقالات"
+    },
+    "placeholders": {
+      "code": "مثال: SF001",
+      "libelle": "مثال: الهواتف الذكية",
+      "description": "وصف العائلة الفرعية",
+      "image": "رابط الصورة",
+      "search": "البحث عن عائلة فرعية..."
+    },
+    "modal": {
+      "createTitle": "إنشاء عائلة فرعية جديدة",
+      "editTitle": "تعديل العائلة الفرعية:",
+      "viewTitle": "تفاصيل العائلة الفرعية:",
+      "sections": {
+        "basicInfo": "المعلومات الأساسية",
+        "statistics": "الإحصائيات"
+      }
+    },
+    "messages": {
+      "createSuccess": "تم إنشاء العائلة الفرعية بنجاح",
+      "updateSuccess": "تم تحديث العائلة الفرعية بنجاح",
+      "deleteSuccess": "تم حذف العائلة الفرعية بنجاح",
+      "deleteConfirm": "هل أنت متأكد من أنك تريد حذف هذه العائلة الفرعية؟",
+      "duplicateSuccess": "تم نسخ العائلة الفرعية بنجاح",
+      "statusChanged": "تم تغيير الحالة بنجاح"
+    },
+    "actions": {
+      "newSousFamille": "عائلة فرعية جديدة",
+      "activate": "تفعيل",
+      "deactivate": "إلغاء التفعيل",
+      "backToFamilles": "العودة إلى العائلات"
+    }
+  },
+  "article": {
+    "main": {
+      "title": "إدارة المقالات",
+      "subtitle": "إدارة وتنظيم مقالات المخزون الخاص بك"
+    },
+    "dashboard": {
+      "title": "لوحة تحكم المقالات",
+      "subtitle": "نظرة عامة سريعة على مقالاتك وإحصائياتها",
+      "viewStats": "عرض الإحصائيات"
+    },
+    "quickActions": {
+      "create": {
+        "title": "إنشاء مقال",
+        "description": "إضافة مقال جديد إلى المخزون"
+      },
+      "import": {
+        "title": "استيراد المقالات",
+        "description": "استيراد مقالات متعددة من ملف"
+      },
+      "export": {
+        "title": "تصدير المقالات",
+        "description": "تصدير بيانات المقالات إلى ملف"
+      },
+      "search": {
+        "title": "البحث في المقالات",
+        "description": "البحث والتصفية في المقالات"
+      }
+    },
+    "breadcrumb": {
+      "home": "المقالات",
+      "create": "إنشاء مقال",
+      "edit": "تعديل المقال",
+      "stats": "الإحصائيات",
+      "import": "استيراد",
+      "export": "تصدير",
+      "search": "البحث"
+    }
+  },
+  "article": {
+    "fields": {
+      "codeBarres": "رمز المنتج",
+      "designation": "التسمية",
+      "rayon": "القسم",
+      "prixVente": "سعر البيع",
+      "stock": "المخزون",
+      "status": "الحالة"
+    },
+    "list": {
+      "title": "قائمة المقالات",
+      "subtitle": "إدارة وعرض جميع المقالات"
+    },
+    "placeholders": {
+      "search": "البحث في المقالات..."
+    },
+    "alerts": {
+      "lowStock": "مخزون منخفض"
+    },
+    "badges": {
+      "horsStock": "خارج المخزون",
+      "soutenu": "مدعوم"
+    },
+    "actions": {
+      "deactivate": "إلغاء التفعيل",
+      "activate": "تفعيل"
+    }
+  },
+  "article": {
+    "fields": {
+      "codeBarres": "رمز المنتج",
+      "referenceInterne": "المرجع الداخلي",
+      "designation": "التسمية",
+      "rayon": "القسم",
+      "famille": "العائلة",
+      "sousFamille": "العائلة الفرعية",
+      "gamme": "النطاق",
+      "marque": "العلامة التجارية",
+      "prixAchat": "سعر الشراء",
+      "prixVente": "سعر البيع",
+      "prixTTC": "السعر شامل الضريبة",
+      "tauxTVA": "معدل ضريبة القيمة المضافة",
+      "stock": "المخزون",
+      "stockMin": "الحد الأدنى للمخزون",
+      "stockMax": "الحد الأقصى للمخزون",
+      "poidsBrut": "الوزن الإجمالي",
+      "poidsNet": "الوزن الصافي",
+      "status": "الحالة",
+      "horsStock": "خارج المخزون",
+      "compose": "مركب",
+      "articleSoutenu": "مقال مدعوم",
+      "fabrication": "التصنيع",
+      "tvaAchat": "ضريبة القيمة المضافة على الشراء",
+      "tvaVente": "ضريبة القيمة المضافة على البيع",
+      "classification": "التصنيف",
+      "options": "الخيارات"
+    },
+    "form": {
+      "createTitle": "إنشاء مقال جديد",
+      "editTitle": "تعديل المقال",
+      "createSubtitle": "إضافة مقال جديد إلى الكتالوج",
+      "editSubtitle": "تعديل تفاصيل المقال",
+      "steps": {
+        "basicInfo": "المعلومات الأساسية",
+        "classification": "التصنيف",
+        "pricing": "التسعير",
+        "inventory": "المخزون",
+        "options": "الخيارات"
+      },
+      "sections": {
+        "articleOptions": "خيارات المقال"
+      },
+      "summary": {
+        "title": "ملخص المقال"
+      }
+    },
+    "list": {
+      "title": "قائمة المقالات",
+      "subtitle": "إدارة وعرض جميع المقالات"
+    },
+    "placeholders": {
+      "search": "البحث في المقالات...",
+      "codeBarres": "أدخل رمز المنتج",
+      "referenceInterne": "أدخل المرجع الداخلي",
+      "designation": "أدخل وصف المنتج",
+      "marque": "أدخل اسم العلامة التجارية",
+      "famille": "اختر العائلة",
+      "sousFamille": "اختر العائلة الفرعية"
+    },
+    "validation": {
+      "referenceRequired": "المرجع الداخلي مطلوب",
+      "designationRequired": "الوصف مطلوب",
+      "codeBarresRequired": "رمز المنتج مطلوب",
+      "prixVenteRequired": "سعر البيع مطلوب ويجب أن يكون أكبر من صفر",
+      "stockMaxInvalid": "الحد الأقصى للمخزون يجب أن يكون أكبر من أو يساوي الحد الأدنى"
+    },
+    "helpers": {
+      "prixTTCCalculated": "يتم حساب السعر شامل الضريبة تلقائياً",
+      "stockMin": "الحد الأدنى لتنبيه نقص المخزون",
+      "stockMax": "الحد الأقصى المسموح للمخزون",
+      "horsStock": "المنتج غير متوفر في المخزون",
+      "compose": "منتج مكون من عدة أجزاء",
+      "articleSoutenu": "منتج مدعوم أو ترويجي",
+      "fabrication": "منتج يتم تصنيعه داخلياً"
+    },
+    "options": {
+      "rayon": {
+        "electronique": "إلكترونيات",
+        "vetements": "ملابس",
+        "alimentaire": "غذائي",
+        "cosmetiques": "مستحضرات تجميل",
+        "meubles": "أثاث"
+      },
+      "gamme": {
+        "economique": "اقتصادي",
+        "standard": "عادي",
+        "premium": "ممتاز",
+        "luxe": "فاخر"
+      },
+      "famille": {
+        "electronique": {
+          "telephones": "هواتف",
+          "ordinateurs": "حاسوب",
+          "accessoires": "إكسسوارات"
+        },
+        "vetements": {
+          "hauts": "قمصان",
+          "bas": "بناطيل",
+          "chaussures": "أحذية"
+        },
+        "alimentaire": {
+          "laitiers": "منتجات الألبان",
+          "viandes": "لحوم",
+          "legumes": "خضروات"
+        },
+        "cosmetiques": {
+          "soinsVisage": "عناية بالوجه",
+          "parfums": "عطور",
+          "maquillage": "مكياج"
+        },
+        "meubles": {
+          "mobilierBureau": "أثاث مكتبي",
+          "salon": "صالون",
+          "chambre": "غرفة نوم"
+        }
+      }
+    },
+    "sousFamille": {
+      "telephones": {
+        "smartphones": "هواتف ذكية",
+        "fixes": "هواتف ثابتة",
+        "accessoires": "إكسسوارات الهاتف"
+      },
+      "ordinateurs": {
+        "portables": "حاسوب محمول",
+        "bureautique": "حاسوب مكتبي",
+        "tablettes": "أجهزة لوحية"
+      },
+      "accessoires": {
+        "cables": "كابلات",
+        "chargeurs": "شواحن",
+        "etuis": "أغطية"
+      },
+      "hauts": {
+        "tshirts": "تي شيرت",
+        "chemises": "قمصان",
+        "pulls": "بلوفرات"
+      },
+      "bas": {
+        "jeans": "جينز",
+        "pantalons": "بناطيل",
+        "shorts": "شورتات"
+      },
+      "chaussures": {
+        "baskets": "أحذية رياضية",
+        "ville": "أحذية رسمية",
+        "sandales": "صنادل"
+      },
+      "laitiers": {
+        "yaourts": "زبادي",
+        "fromages": "أجبان",
+        "lait": "حليب"
+      },
+      "viandes": {
+        "boeuf": "لحم بقر",
+        "porc": "لحم خنزير",
+        "volaille": "دواجن"
+      },
+      "legumes": {
+        "frais": "خضروات طازجة",
+        "surgeles": "خضروات مجمدة",
+        "conserves": "معلبات"
+      },
+      "soinsVisage": {
+        "cremes": "كريمات",
+        "serums": "سيروم",
+        "nettoyants": "منظفات"
+      },
+      "parfums": {
+        "femme": "عطور نسائية",
+        "homme": "عطور رجالية",
+        "mixte": "عطور مختلطة"
+      },
+      "maquillage": {
+        "fondTeint": "كريم أساس",
+        "rougeLevres": "أحمر شفاه",
+        "mascara": "ماسكارا"
+      },
+      "mobilierBureau": {
+        "chaises": "كراسي",
+        "bureaux": "مكاتب",
+        "armoires": "خزائن"
+      },
+      "salon": {
+        "canapes": "أرائك",
+        "fauteuils": "كراسي استرخاء",
+        "tablesBasses": "طاولات قهوة"
+      },
+      "chambre": {
+        "lits": "أسرّة",
+        "commodes": "خزائن أدراج",
+        "tablesChevet": "طاولات جانبية"
+      }
+    },
+    "alerts": {
+      "lowStock": "مخزون منخفض"
+    },
+    "badges": {
+      "horsStock": "خارج المخزون",
+      "soutenu": "مدعوم",
+      "compose": "مركب",
+      "fabrication": "تصنيع"
+    },
+    "actions": {
+      "deactivate": "إلغاء التفعيل",
+      "activate": "تفعيل"
+    }
+  },
+  "gamme": {
+    "title": "قائمة النطاقات",
+    "subtitle": "إدارة نطاقات كتالوج المنتجات",
+    "fields": {
+      "name": "الاسم",
+      "status": "الحالة",
+      "createdAt": "تاريخ الإنشاء",
+      "updatedAt": "آخر تحديث",
+      "articlesCount": "عدد المقالات"
+    },
+    "placeholders": {
+      "name": "مثال: ممتاز",
+      "search": "البحث في النطاقات..."
+    },
+    "modal": {
+      "createTitle": "إنشاء نطاق جديد",
+      "editTitle": "تعديل النطاق:",
+      "viewTitle": "تفاصيل النطاق:",
+      "sections": {
+        "basicInfo": "المعلومات الأساسية",
+        "statistics": "الإحصائيات"
+      }
+    },
+    "messages": {
+      "createSuccess": "تم إنشاء النطاق بنجاح",
+      "updateSuccess": "تم تحديث النطاق بنجاح",
+      "deleteSuccess": "تم حذف النطاق بنجاح",
+      "deleteConfirm": "هل أنت متأكد من رغبتك في حذف هذا النطاق؟",
+      "duplicateSuccess": "تم نسخ النطاق بنجاح",
+      "statusChanged": "تم تغيير الحالة بنجاح"
+    },
+    "actions": {
+      "newGamme": "نطاق جديد",
+      "activate": "تفعيل",
+      "deactivate": "إلغاء التفعيل"
+    }
+  },
+  "marque": {
+    "title": "قائمة العلامات التجارية",
+    "subtitle": "إدارة العلامات التجارية في كتالوج المنتجات",
+    "fields": {
+      "name": "الاسم",
+      "status": "الحالة",
+      "createdAt": "تاريخ الإنشاء",
+      "updatedAt": "آخر تحديث",
+      "articlesCount": "عدد المقالات"
+    },
+    "placeholders": {
+      "name": "مثال: سامسونغ",
+      "search": "البحث في العلامات التجارية..."
+    },
+    "modal": {
+      "createTitle": "إنشاء علامة تجارية جديدة",
+      "editTitle": "تعديل العلامة التجارية:",
+      "viewTitle": "تفاصيل العلامة التجارية:",
+      "sections": {
+        "basicInfo": "المعلومات الأساسية",
+        "statistics": "الإحصائيات"
+      }
+    },
+    "messages": {
+      "createSuccess": "تم إنشاء العلامة التجارية بنجاح",
+      "updateSuccess": "تم تحديث العلامة التجارية بنجاح",
+      "deleteSuccess": "تم حذف العلامة التجارية بنجاح",
+      "deleteConfirm": "هل أنت متأكد من رغبتك في حذف هذه العلامة التجارية؟",
+      "duplicateSuccess": "تم نسخ العلامة التجارية بنجاح",
+      "statusChanged": "تم تغيير الحالة بنجاح"
+    },
+    "actions": {
+      "newMarque": "علامة تجارية جديدة",
+      "activate": "تفعيل",
+      "deactivate": "إلغاء التفعيل"
+    }
+  },
+  "compte": {
+    "title": "إدارة الحسابات البنكية",
+    "subtitle": "عرض وإدارة جميع الحسابات البنكية",
+    "fields": {
+      "bank": "البنك",
+      "accountNumber": "رقم الحساب",
+      "accountName": "اسم الحساب",
+      "accountType": "نوع الحساب",
+      "currency": "العملة",
+      "openingDate": "تاريخ الفتح",
+      "closingDate": "تاريخ الإغلاق",
+      "status": "الحالة",
+      "balance": "الرصيد",
+      "overdraftLimit": "حد السحب على المكشوف",
+      "interestRate": "معدل الفائدة",
+      "iban": "رقم الآيبان",
+      "bic": "رمز البنك",
+      "notes": "ملاحظات"
+    },
+    "accountTypes": {
+      "current": "جاري",
+      "savings": "توفير",
+      "investment": "استثمار",
+      "other": "أخرى"
+    },
+    "actions": {
+      "newCompte": "حساب جديد",
+      "edit": "تعديل",
+      "view": "عرض",
+      "delete": "حذف",
+      "duplicate": "تكرار"
+    }
+  },
+  "banque": {
+    "title": "إدارة البنوك",
+    "subtitle": "إدارة المؤسسات المصرفية الخاصة بك",
+    "fields": {
+      "name": "اسم البنك",
+      "code": "رمز البنك",
+      "status": "الحالة",
+      "createdAt": "تاريخ الإنشاء"
+    },
+    "placeholders": {
+      "name": "أدخل اسم البنك",
+      "code": "أدخل رمز البنك",
+      "search": "البحث في البنوك..."
+    },
+    "actions": {
+      "newBanque": "بنك جديد",
+      "activate": "تفعيل",
+      "deactivate": "إلغاء التفعيل"
+    },
+    "modal": {
+      "createTitle": "إنشاء بنك جديد",
+      "editTitle": "تعديل البنك"
+    }
+  },
+  "compte": {
+    "title": "إدارة الحسابات",
+    "subtitle": "إدارة حساباتك المصرفية والصناديق",
+    "fields": {
+      "bank": "البنك",
+      "accountNumber": "رقم الحساب",
+      "accountType": "نوع الحساب",
+      "status": "الحالة",
+      "createdAt": "تاريخ الإنشاء"
+    },
+    "placeholders": {
+      "accountNumber": "أدخل رقم الحساب",
+      "search": "البحث في الحسابات..."
+    },
+    "accountTypes": {
+      "compte_bancaire": "حساب مصرفي",
+      "caisse": "صندوق"
+    },
+    "actions": {
+      "newCompte": "حساب جديد",
+      "activate": "تفعيل",
+      "deactivate": "إلغاء التفعيل"
+    },
+    "modal": {
+      "createTitle": "إنشاء حساب جديد",
+      "editTitle": "تعديل الحساب"
+    }
+  },
+  "common": {
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "labels": {
+      "actions": "الإجراءات",
+      "moreOptions": "خيارات أكثر",
+      "copy": "نسخة",
+      "notSpecified": "غير محدد",
+      "none": "لا يوجد"
+    },
+    "actions": {
+      "filter": "تصفية",
+      "view": "عرض",
+      "edit": "تعديل",
+      "update": "تحديث",
+      "duplicate": "نسخ",
+      "delete": "حذف",
+      "cancel": "إلغاء",
+      "create": "إنشاء",
+      "save": "حفظ",
+      "next": "التالي",
+      "previous": "السابق"
+    }
+  },
+  "common": {
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "actions": {
+      "create": "إنشاء",
+      "update": "تحديث",
+      "delete": "حذف",
+      "duplicate": "نسخ",
+      "view": "عرض التفاصيل",
+      "cancel": "إلغاء",
+      "save": "حفظ",
+      "search": "بحث",
+      "filter": "تصفية",
+      "reset": "إعادة تعيين",
+      "export": "تصدير",
+      "import": "استيراد"
+    },
+    "labels": {
+      "yes": "نعم",
+      "no": "لا",
+      "loading": "جاري التحميل...",
+      "noData": "لا توجد بيانات",
+      "error": "خطأ",
+      "success": "نجح",
+      "warning": "تحذير",
+      "info": "معلومات",
+      "actions": "الإجراءات",
+      "moreOptions": "خيارات أكثر",
+      "copy": "نسخة"
+    }
+  }
+}

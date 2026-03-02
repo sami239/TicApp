@@ -1,0 +1,1094 @@
+{
+  "navigation": {
+    "dashboards": "Dashboards",
+    "crm": "CRM",
+    "analytics": "Analytics",
+    "eCommerce": "eCommerce",
+    "academy": "Academy",
+    "logistics": "Logistics",
+    "frontPages": "Front Pages",
+    "landing": "Landing",
+    "pricing": "Pricing",
+    "payment": "Payment",
+    "checkout": "Checkout",
+    "helpCenter": "Help Center",
+    "appsPages": "Apps & Pages",
+    "apps": "Apps",
+    "dashboard": "Dashboard",
+    "products": "Products",
+    "list": "List",
+    "add": "Add",
+    "category": "Category",
+    "orders": "Orders",
+    "details": "Details",
+    "customers": "Customers",
+    "manageReviews": "Manage Reviews",
+    "referrals": "Referrals",
+    "settings": "Settings",
+    "myCourses": "My Courses",
+    "courseDetails": "Course Details",
+    "fleet": "Fleet",
+    "email": "Email",
+    "chat": "Chat",
+    "calendar": "Calendar",
+    "kanban": "Kanban",
+    "invoice": "Invoice",
+    "preview": "Preview",
+    "edit": "Edit",
+    "user": "User",
+    "view": "View",
+    "rolesPermissions": "Roles & Permissions",
+    "roles": "Roles",
+    "permissions": "Permissions",
+    "pages": "Pages",
+    "userProfile": "User Profile",
+    "accountSettings": "Account Settings",
+    "faq": "FAQ",
+    "miscellaneous": "Miscellaneous",
+    "comingSoon": "Coming Soon",
+    "underMaintenance": "Under Maintenance",
+    "pageNotFound404": "Page Not Found - 404",
+    "notAuthorized401": "Not Authorized - 401",
+    "authPages": "Auth Pages",
+    "login": "Login",
+    "loginV1": "Login v1",
+    "loginV2": "Login v2",
+    "register": "Register",
+    "registerV1": "Register v1",
+    "registerV2": "Register v2",
+    "registerMultiSteps": "Register Multi-Steps",
+    "verifyEmail": "Verify Email",
+    "verifyEmailV1": "Verify Email v1",
+    "verifyEmailV2": "Verify Email v2",
+    "forgotPassword": "Forgot Password",
+    "forgotPasswordV1": "Forgot Password v1",
+    "forgotPasswordV2": "Forgot Password v2",
+    "resetPassword": "Reset Password",
+    "resetPasswordV1": "Reset Password v1",
+    "resetPasswordV2": "Reset Password v2",
+    "twoSteps": "Two Steps",
+    "twoStepsV1": "Two Steps v1",
+    "twoStepsV2": "Two Steps v2",
+    "wizardExamples": "Wizard Examples",
+    "propertyListing": "Property Listing",
+    "createDeal": "Create Deal",
+    "dialogExamples": "Dialog Examples",
+    "widgetExamples": "Widget Examples",
+    "basic": "Basic",
+    "advanced": "Advanced",
+    "statistics": "Statistics",
+    "actions": "Actions",
+    "formsAndTables": "Forms & Tables",
+    "formLayouts": "Form Layouts",
+    "formValidation": "Form Validation",
+    "formWizard": "Form Wizard",
+    "reactTable": "React Table",
+    "formELements": "Form Elements",
+    "muiTables": "MUI Tables",
+    "chartsMisc": "Charts & Misc",
+    "charts": "Charts",
+    "recharts": "Recharts",
+    "apex": "Apex",
+    "foundation": "Foundation",
+    "components": "Components",
+    "menuExamples": "Menu Examples",
+    "raiseSupport": "Raise Support",
+    "documentation": "Documentation",
+    "others": "Others",
+    "itemWithBadge": "Item with Badge",
+    "externalLink": "External Link",
+    "menuLevels": "Menu Levels",
+    "menuLevel2": "Menu Level 2",
+    "menuLevel3": "Menu Level 3",
+    "disabledMenu": "Disabled Menu",
+    "GestionArticle": "Product Management",
+    "listeRayon": "Departments List",
+    "listeTaxe": "Tax List",
+    "listefamille": "Categories List",
+    "ficheArticle": "Products List",
+    "listeGamme": "Ranges List",
+    "listeMarque": "Brands List",
+    "GestionClients": "Customer Management",
+    "listeClients": "Customers List",
+    "ListeFournisseur": "Suppliers List",
+    "listeVehicule": "Vehicles List",
+    "listeVehiculeAv": "Advanced Vehicles List",
+    "depense": "Expenses",
+    "stock": "Stock",
+    "stockParDepot": "Stock by Warehouse",
+    "facture": "Invoices",
+    "documents": "Documents",
+    "depot": "Warehouse Management",
+    "Cloture": "Closure",
+    "GestionBancaire": "Banking Management",
+    "ListeBanque": "Banks List",
+    "ListeCompte": "Accounts List",
+    "Tresorerie": "Treasury",
+    "transactions": "Transactions",
+    "Supervision": "Analysis & Supervision",
+    "objectifs": "Objectives",
+    "planification": "Visit Reports",
+    "ajouterPlanning": "Tour Management",
+    "clients": "Client Directory",
+    "ventesDoc": "Sales by Doc",
+    "ventesArt": "Sales by Item",
+    "reglements": "Payments",
+    "Finance": "Finance & Bank",
+    "stockSession": "stock Session"
+  },
+  "users": {
+    "title": "User Management",
+    "addUser": "Add User",
+    "editUser": "Edit User",
+    "edit": "Edit",
+    "delete": "Delete",
+    "cancel": "Cancel",
+    "admin": "Admin",
+    "user": "User",
+    "role": "Role",
+    "avatar": "Profile Picture (URL)",
+    "designation": "Position",
+    "chips": {
+      "admin": "Admin",
+      "user": "User",
+      "active": "Active"
+    },
+    "roles": {
+      "admin": "Administrator",
+      "user": "User"
+    },
+    "stats": {
+      "projects": "Projects",
+      "tasks": "Tasks",
+      "connections": "Connections"
+    }
+  },
+  "profile": {
+    "prenom": "First Name",
+    "nom": "Full Name",
+    "socite": "Company",
+    "contact": "Contact",
+    "address": "Address",
+    "code_postal": "Postal Code",
+    "country": "Country",
+    "company": "Company",
+    "enterprise": "Enterprise",
+    "connected": "Connected",
+    "since": "Since",
+    "companyLogo": "Company Logo",
+    "profileBackground": "Profile Background",
+    "contactInfo": "Contact Information",
+    "businessActivity": "Business Activity",
+    "location": "Location",
+    "joiningDate": "Joining Date",
+    "email": "Email",
+    "phone": "Phone",
+    "fax": "Fax",
+    "mobile": "Mobile",
+    "city": "City",
+    "website": "Website",
+    "taxNumber": "Tax Number",
+    "companyId": "Company ID",
+    "bankAccount": "Bank Account",
+    "bank": "Bank",
+    "financialResponsible": "Financial Responsible",
+    "establishmentNumber": "Establishment Number",
+    "commercialRegister": "Commercial Register",
+    "postalAccount": "Postal Account",
+    "customsCode": "Customs Code",
+    "marketOrigin": "Market Origin",
+    "localAndExport": "Local and Export Market",
+    "softwareDevelopment": "Software Development and IT Services",
+    "fields": {
+      "email": "Email"
+    },
+    "actions": {
+      "save": "Save Changes"
+    },
+    "photo": {
+      "alt": "Company Logo",
+      "upload": "Upload New Logo",
+      "reset": "Reset",
+      "restrictions": "Allowed formats: JPG, GIF or PNG. Maximum size: 800 KB"
+    }
+  },
+  "account": {
+    "countries": {
+      "tunisia": "Tunisia",
+      "france": "France",
+      "algeria": "Algeria",
+      "morocco": "Morocco",
+      "libya": "Libya",
+      "usa": "United States",
+      "uk": "United Kingdom",
+      "germany": "Germany",
+      "spain": "Spain",
+      "italy": "Italy",
+      "canada": "Canada",
+      "australia": "Australia"
+    },
+    "languages": {
+      "french": "French"
+    }
+  },
+  "userProfile": {
+    "tabs": {
+      "profile": "Profile",
+      "teams": "Teams",
+      "projects": "Projects",
+      "connections": "Connections"
+    }
+  },
+  "tabs": {
+    "company": "Company",
+    "contact": "Contact",
+    "address": "Address",
+    "legal": "Legal",
+    "banking": "Banking",
+    "additional": "Additional",
+    "documents": "Document Numbering",
+    "fiscal": "Fiscal Configuration",
+    "security": "Security",
+    "roles": "Role Management"
+  },
+  "company": {
+    "sections": {
+      "general": "General company information",
+      "contact": "Contact details",
+      "address": "Company address"
+    },
+    "fields": {
+      "commercialName": "Commercial name",
+      "commercialActivity": "Commercial activity",
+      "email": "Email address",
+      "website": "Website",
+      "id": "Company identifier",
+      "marketOrigin": "Market origin",
+      "phone": "Phone number",
+      "gsm": "Mobile phone",
+      "fax": "Fax",
+      "financialResponsible": "Financial responsible",
+      "address": "Full address",
+      "city": "City",
+      "country": "Country",
+      "commercialRegister": "Commercial register",
+      "fiscalNumber": "Fiscal number",
+      "vatCode": "VAT code",
+      "customsCode": "Customs code",
+      "categoryCode": "Category code",
+      "depositId": "Deposit ID",
+      "secondaryEstablishment": "Secondary establishment number",
+      "bankAccount": "Bank account (IBAN)",
+      "bank": "Bank",
+      "postalAccount": "Postal account (CCP)",
+      "logo": "Logo URL"
+    },
+    "placeholders": {
+      "commercialName": "Your company name",
+      "commercialActivity": "Business sector",
+      "email": "contact@company.com",
+      "website": "https://www.company.com",
+      "id": "TC2025001",
+      "marketOrigin": "Local and export market",
+      "phone": "+1 (555) 123-4567",
+      "gsm": "+1 (555) 987-6543",
+      "fax": "+1 (555) 123-4568",
+      "financialResponsible": "John Smith",
+      "address": "123 Main Street",
+      "city": "New York",
+      "commercialRegister": "RC123456",
+      "fiscalNumber": "0123456789ABC",
+      "vatCode": "US123456789",
+      "customsCode": "US001234",
+      "categoryCode": "CAT001",
+      "depositId": "DEP789456",
+      "secondaryEstablishment": "ESTAB2025",
+      "bankAccount": "US12 3456 7890 1234 5678 9012 34",
+      "bank": "First National Bank",
+      "postalAccount": "PO 12345678",
+      "logo": "/images/logos/company-logo.png"
+    },
+    "actions": {
+      "save": "Save information",
+      "reset": "Reset"
+    }
+  },
+  "documents": {
+    "sections": {
+      "numbering": "Document numbering start"
+    },
+    "fields": {
+      "command": "Command",
+      "commandNumber": "Command numbering",
+      "quote": "Quote",
+      "quoteNumber": "Quote numbering",
+      "preparation": "Preparation slip",
+      "preparationNumber": "Preparation numbering",
+      "delivery": "Delivery slip",
+      "deliveryNumber": "Delivery numbering",
+      "invoice": "Invoice",
+      "invoiceNumber": "Invoice numbering",
+      "avoir": "Credit note",
+      "avoirNumber": "Credit note numbering",
+      "exitSlip": "Exit slip",
+      "exitSlipNumber": "Exit slip numbering",
+      "returnSlip": "Return slip",
+      "returnSlipNumber": "Return slip numbering",
+      "transferSlip": "Transfer slip",
+      "transferSlipNumber": "Transfer slip numbering",
+      "client": "Client",
+      "clientNumber": "Client numbering"
+    },
+    "placeholders": {
+      "returnSlip": "BR",
+      "client": "CLI"
+    },
+    "actions": {
+      "save": "Save settings",
+      "reset": "Reset"
+    }
+  },
+  "printing": {
+    "sections": {
+      "settings": "Print labels",
+      "options": "Print options"
+    },
+    "fields": {
+      "command": "Command",
+      "quote": "Quote",
+      "delivery": "Delivery slip",
+      "invoice": "Invoice",
+      "avoir": "Credit note",
+      "returnSlip": "Return slip",
+      "maxCounter": "Maximum counter",
+      "ticketFormat": "Ticket format"
+    },
+    "placeholders": {
+      "command": "Command",
+      "quote": "Quote",
+      "delivery": "Delivery slip",
+      "invoice": "Invoice",
+      "avoir": "Credit note",
+      "returnSlip": "Return slip"
+    },
+    "options": {
+      "blToBs": "Print BL ->BS",
+      "fcToBl": "Print FC ->BL/FC",
+      "ticketCounter": "Ticket number with counter"
+    }
+  },
+  "fiscal": {
+    "sections": {
+      "article": "Article prefix",
+      "taxes": "Fixed tax"
+    },
+    "fields": {
+      "articleReference": "Article reference",
+      "transportTax": "Transport tax %",
+      "fodecTax": "FODEC tax %",
+      "tpeTax": "TPE tax %",
+      "fiscalStamp": "Fiscal stamp"
+    },
+    "actions": {
+      "save": "Save fiscal configuration",
+      "reset": "Reset"
+    }
+  },
+  "security": {
+    "sections": {
+      "password": "Change password"
+    },
+    "description": "For security reasons, please enter your current password to confirm the changes.",
+    "fields": {
+      "currentPassword": "Current password",
+      "newPassword": "New password",
+      "confirmPassword": "Confirm password"
+    },
+    "placeholders": {
+      "currentPassword": "Enter your current password",
+      "newPassword": "Minimum 8 characters",
+      "confirmPassword": "Confirm the new password"
+    },
+    "requirements": {
+      "title": "Password requirements:",
+      "length": "At least 8 characters",
+      "uppercase": "At least one uppercase letter",
+      "lowercase": "At least one lowercase letter",
+      "number": "At least one number",
+      "special": "At least one special character (@$!%*?&)"
+    },
+    "errors": {
+      "passwordMismatch": "Passwords do not match"
+    },
+    "actions": {
+      "changePassword": "Change password",
+      "reset": "Cancel"
+    }
+  },
+  "roles": {
+    "sections": {
+      "management": "Role management"
+    },
+    "description": "Manage roles and permissions for your company users.",
+    "placeholder": "Role management content to implement",
+    "actions": {
+      "save": "Save roles",
+      "reset": "Reset"
+    }
+  },
+  "rayon": {
+    "title": "Department List",
+    "subtitle": "Manage your product catalog departments",
+    "fields": {
+      "code": "Code",
+      "libelle": "Label",
+      "description": "Description",
+      "status": "Status",
+      "articlesCount": "Articles count",
+      "createdAt": "Created date",
+      "updatedAt": "Last updated"
+    },
+    "placeholders": {
+      "code": "e.g. DEPT001",
+      "libelle": "e.g. Electronics",
+      "description": "Department description",
+      "search": "Search department..."
+    },
+    "modal": {
+      "createTitle": "Create new department",
+      "editTitle": "Edit department:",
+      "viewTitle": "Department details:",
+      "sections": {
+        "basicInfo": "Basic Information",
+        "statistics": "Statistics"
+      }
+    },
+    "messages": {
+      "createSuccess": "Department created successfully",
+      "updateSuccess": "Department updated successfully",
+      "deleteSuccess": "Department deleted successfully",
+      "deleteConfirm": "Are you sure you want to delete this department?",
+      "duplicateSuccess": "Department duplicated successfully",
+      "statusChanged": "Status changed successfully"
+    },
+    "actions": {
+      "newRayon": "New Department",
+      "activate": "Activate",
+      "deactivate": "Deactivate"
+    }
+  },
+  "taxe": {
+    "title": "Tax List",
+    "subtitle": "Manage taxes and fiscal parameters of your system",
+    "fields": {
+      "code": "Code",
+      "libelle": "Label",
+      "description": "Description",
+      "status": "Status",
+      "createdAt": "Created date",
+      "updatedAt": "Last updated",
+      "tvaAchat": "VAT Purchase",
+      "tvaVente": "VAT Sale",
+      "droitCons": "Consumption Duty",
+      "fodecAchat": "FODEC Purchase",
+      "fodecVente": "FODEC Sale",
+      "tpeAchat": "TPE Purchase",
+      "ecoDef": "Eco-Defense",
+      "prixTtcSt": "Price TTC S.T",
+      "transportHt": "Transport HT",
+      "prixRevTtc": "Rev.Price TTC",
+      "escompte": "Discount",
+      "prixNetTtc": "Net Price TTC",
+      "prixNetSiGrat": "Net Price If Free",
+      "toleranceVente": "Sales Tolerance",
+      "horsFact": "Off Invoice"
+    },
+    "labels": {
+      "achat": "Purchase",
+      "vente": "Sale"
+    },
+    "placeholders": {
+      "code": "e.g. VAT001",
+      "libelle": "e.g. Standard VAT",
+      "description": "Tax description",
+      "search": "Search tax..."
+    },
+    "modal": {
+      "createTitle": "Create new tax",
+      "editTitle": "Edit tax:",
+      "viewTitle": "Tax details:",
+      "sections": {
+        "basicInfo": "Basic Information",
+        "tva": "VAT Configuration",
+        "rates": "Tax Rates",
+        "prices": "Price Configuration",
+        "options": "Advanced Options"
+      }
+    },
+    "messages": {
+      "createSuccess": "Tax created successfully",
+      "updateSuccess": "Tax updated successfully",
+      "deleteSuccess": "Tax deleted successfully",
+      "deleteConfirm": "Are you sure you want to delete this tax?",
+      "duplicateSuccess": "Tax duplicated successfully",
+      "statusChanged": "Status changed successfully"
+    },
+    "actions": {
+      "newTaxe": "New Tax",
+      "activate": "Activate",
+      "deactivate": "Deactivate"
+    }
+  },
+  "famille": {
+    "title": "Family List",
+    "subtitle": "Manage your product catalog families",
+    "fields": {
+      "code": "Code",
+      "libelle": "Label",
+      "description": "Description",
+      "status": "Status",
+      "createdAt": "Created date",
+      "updatedAt": "Last updated",
+      "sousFamillesCount": "Sub-Families Count",
+      "articlesCount": "Articles Count",
+      "image": "Image"
+    },
+    "labels": {
+      "sousFamilles": "sub-families",
+      "articles": "articles"
+    },
+    "placeholders": {
+      "code": "e.g. FAM001",
+      "libelle": "e.g. Electronics",
+      "description": "Family description",
+      "image": "Image URL",
+      "search": "Search family..."
+    },
+    "modal": {
+      "createTitle": "Create new family",
+      "editTitle": "Edit family:",
+      "viewTitle": "Family details:",
+      "sections": {
+        "basicInfo": "Basic Information",
+        "statistics": "Statistics"
+      }
+    },
+    "messages": {
+      "createSuccess": "Family created successfully",
+      "updateSuccess": "Family updated successfully",
+      "deleteSuccess": "Family deleted successfully",
+      "deleteConfirm": "Are you sure you want to delete this family?",
+      "duplicateSuccess": "Family duplicated successfully",
+      "statusChanged": "Status changed successfully"
+    },
+    "actions": {
+      "newFamille": "New Family",
+      "activate": "Activate",
+      "deactivate": "Deactivate",
+      "viewSousFamilles": "View Sub-Families"
+    }
+  },
+  "article": {
+    "main": {
+      "title": "Articles Management",
+      "subtitle": "Manage and organize your inventory articles"
+    },
+    "dashboard": {
+      "title": "Articles Dashboard",
+      "subtitle": "Quick overview of your articles and statistics",
+      "viewStats": "View Statistics"
+    },
+    "quickActions": {
+      "create": {
+        "title": "Create Article",
+        "description": "Add a new article to inventory"
+      },
+      "import": {
+        "title": "Import Articles",
+        "description": "Import multiple articles from file"
+      },
+      "export": {
+        "title": "Export Articles",
+        "description": "Export articles data to file"
+      },
+      "search": {
+        "title": "Search Articles",
+        "description": "Search and filter through articles"
+      }
+    },
+    "breadcrumb": {
+      "home": "Articles",
+      "create": "Create Article",
+      "edit": "Edit Article",
+      "stats": "Statistics",
+      "import": "Import",
+      "export": "Export",
+      "search": "Search"
+    },
+    "fields": {
+      "codeBarres": "Barcode",
+      "referenceInterne": "Internal Reference",
+      "designation": "Description",
+      "rayon": "Department",
+      "famille": "Family",
+      "sousFamille": "Sub-family",
+      "gamme": "Range",
+      "marque": "Brand",
+      "prixAchat": "Purchase Price",
+      "prixVente": "Sale Price",
+      "prixTTC": "Price Incl. Tax",
+      "tauxTVA": "VAT Rate",
+      "stock": "Stock",
+      "stockMin": "Minimum Stock",
+      "stockMax": "Maximum Stock",
+      "poidsBrut": "Gross Weight",
+      "poidsNet": "Net Weight",
+      "status": "Status",
+      "horsStock": "Out of Stock",
+      "compose": "Composite",
+      "articleSoutenu": "Supported Article",
+      "fabrication": "Manufacturing",
+      "tvaAchat": "Purchase VAT",
+      "tvaVente": "Sale VAT",
+      "classification": "Classification",
+      "options": "Options"
+    },
+    "form": {
+      "createTitle": "Create New Article",
+      "editTitle": "Edit Article",
+      "createSubtitle": "Add a new article to the catalog",
+      "editSubtitle": "Edit article details",
+      "steps": {
+        "basicInfo": "Basic Information",
+        "classification": "Classification",
+        "pricing": "Pricing",
+        "inventory": "Inventory",
+        "options": "Options"
+      },
+      "sections": {
+        "articleOptions": "Article Options"
+      },
+      "summary": {
+        "title": "Article Summary"
+      }
+    },
+    "list": {
+      "title": "Articles List",
+      "subtitle": "Manage and view all articles"
+    },
+    "placeholders": {
+      "search": "Search articles...",
+      "codeBarres": "Enter barcode",
+      "referenceInterne": "Enter internal reference",
+      "designation": "Enter product description",
+      "marque": "Enter brand name",
+      "famille": "Choose a family",
+      "sousFamille": "Choose a sub-family"
+    },
+    "validation": {
+      "referenceRequired": "Internal reference is required",
+      "designationRequired": "Description is required",
+      "codeBarresRequired": "Barcode is required",
+      "prixVenteRequired": "Sale price is required and must be greater than zero",
+      "stockMaxInvalid": "Maximum stock must be greater than or equal to minimum stock"
+    },
+    "helpers": {
+      "prixTTCCalculated": "Price including tax is calculated automatically",
+      "stockMin": "Minimum threshold for low stock alert",
+      "stockMax": "Maximum limit allowed for stock",
+      "horsStock": "Product not available in stock",
+      "compose": "Product composed of multiple elements",
+      "articleSoutenu": "Supported or promotional product",
+      "fabrication": "Product manufactured internally",
+      "codeBarresAutoGenerated": "Barcode auto-generated or you can generate a new one"
+    },
+    "alerts": {
+      "lowStock": "Low stock"
+    },
+    "badges": {
+      "horsStock": "Out of stock",
+      "soutenu": "Supported",
+      "compose": "Composite",
+      "fabrication": "Manufacturing"
+    },
+    "actions": {
+      "deactivate": "Deactivate",
+      "activate": "Activate",
+      "generate": "Generate"
+    },
+    "options": {
+      "rayon": {
+        "electronique": "Electronics",
+        "vetements": "Clothing",
+        "alimentaire": "Food",
+        "cosmetiques": "Cosmetics",
+        "meubles": "Furniture"
+      },
+      "gamme": {
+        "economique": "Economic",
+        "standard": "Standard",
+        "premium": "Premium",
+        "luxe": "Luxury"
+      },
+      "famille": {
+        "electronique": {
+          "telephones": "Phones",
+          "ordinateurs": "Computers",
+          "accessoires": "Accessories"
+        },
+        "vetements": {
+          "hauts": "Tops",
+          "bas": "Bottoms",
+          "chaussures": "Shoes"
+        },
+        "alimentaire": {
+          "laitiers": "Dairy Products",
+          "viandes": "Meats",
+          "legumes": "Vegetables"
+        },
+        "cosmetiques": {
+          "soinsVisage": "Face Care",
+          "parfums": "Perfumes",
+          "maquillage": "Makeup"
+        },
+        "meubles": {
+          "mobilierBureau": "Office Furniture",
+          "salon": "Living Room",
+          "chambre": "Bedroom"
+        }
+      },
+      "sousFamille": {
+        "telephones": {
+          "smartphones": "Smartphones",
+          "fixes": "Landline Phones",
+          "accessoires": "Phone Accessories"
+        },
+        "ordinateurs": {
+          "portables": "Laptops",
+          "bureautique": "Desktop Computers",
+          "tablettes": "Tablets"
+        },
+        "accessoires": {
+          "cables": "Cables",
+          "chargeurs": "Chargers",
+          "etuis": "Cases"
+        },
+        "hauts": {
+          "tshirts": "T-shirts",
+          "chemises": "Shirts",
+          "pulls": "Sweaters"
+        },
+        "bas": {
+          "jeans": "Jeans",
+          "pantalons": "Pants",
+          "shorts": "Shorts"
+        },
+        "chaussures": {
+          "baskets": "Sneakers",
+          "ville": "Dress Shoes",
+          "sandales": "Sandals"
+        },
+        "laitiers": {
+          "yaourts": "Yogurts",
+          "fromages": "Cheeses",
+          "lait": "Milk"
+        },
+        "viandes": {
+          "boeuf": "Beef",
+          "porc": "Pork",
+          "volaille": "Poultry"
+        },
+        "legumes": {
+          "frais": "Fresh Vegetables",
+          "surgeles": "Frozen Vegetables",
+          "conserves": "Canned Vegetables"
+        },
+        "soinsVisage": {
+          "cremes": "Creams",
+          "serums": "Serums",
+          "nettoyants": "Cleansers"
+        },
+        "parfums": {
+          "femme": "Women's Perfumes",
+          "homme": "Men's Perfumes",
+          "mixte": "Unisex Perfumes"
+        },
+        "maquillage": {
+          "fondTeint": "Foundation",
+          "rougeLevres": "Lipstick",
+          "mascara": "Mascara"
+        },
+        "mobilierBureau": {
+          "chaises": "Chairs",
+          "bureaux": "Desks",
+          "armoires": "Cabinets"
+        },
+        "salon": {
+          "canapes": "Sofas",
+          "fauteuils": "Armchairs",
+          "tablesBasses": "Coffee Tables"
+        },
+        "chambre": {
+          "lits": "Beds",
+          "commodes": "Dressers",
+          "tablesChevet": "Nightstands"
+        }
+      }
+    }
+  },
+  "common": {
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "labels": {
+      "actions": "Actions",
+      "moreOptions": "More options",
+      "copy": "Copy",
+      "notSpecified": "Not specified",
+      "none": "None"
+    },
+    "actions": {
+      "back": "Back",
+      "save": "Save",
+      "cancel": "Cancel",
+      "delete": "Delete",
+      "edit": "Edit",
+      "view": "View",
+      "search": "Search",
+      "filter": "Filter",
+      "export": "Export",
+      "import": "Import",
+      "next": "Next",
+      "previous": "Previous",
+      "create": "Create",
+      "update": "Update",
+      "duplicate": "Duplicate",
+      "generate": "Generate"
+    }
+  },
+  "gamme": {
+    "title": "Range List",
+    "subtitle": "Manage your product catalog ranges",
+    "fields": {
+      "name": "Name",
+      "status": "Status",
+      "createdAt": "Created date",
+      "updatedAt": "Last updated",
+      "articlesCount": "Articles count"
+    },
+    "placeholders": {
+      "name": "e.g. Premium",
+      "search": "Search range..."
+    },
+    "modal": {
+      "createTitle": "Create new range",
+      "editTitle": "Edit range:",
+      "viewTitle": "Range details:",
+      "sections": {
+        "basicInfo": "Basic Information",
+        "statistics": "Statistics"
+      }
+    },
+    "messages": {
+      "createSuccess": "Range created successfully",
+      "updateSuccess": "Range updated successfully",
+      "deleteSuccess": "Range deleted successfully",
+      "deleteConfirm": "Are you sure you want to delete this range?",
+      "duplicateSuccess": "Range duplicated successfully",
+      "statusChanged": "Status changed successfully"
+    },
+    "actions": {
+      "newGamme": "New Range",
+      "activate": "Activate",
+      "deactivate": "Deactivate"
+    }
+  },
+  "marque": {
+    "title": "Brand List",
+    "subtitle": "Manage your product catalog brands",
+    "fields": {
+      "name": "Name",
+      "status": "Status",
+      "createdAt": "Created date",
+      "updatedAt": "Last updated",
+      "articlesCount": "Articles count"
+    },
+    "placeholders": {
+      "name": "e.g. Samsung",
+      "search": "Search brand..."
+    },
+    "modal": {
+      "createTitle": "Create new brand",
+      "editTitle": "Edit brand:",
+      "viewTitle": "Brand details:",
+      "sections": {
+        "basicInfo": "Basic Information",
+        "statistics": "Statistics"
+      }
+    },
+    "messages": {
+      "createSuccess": "Brand created successfully",
+      "updateSuccess": "Brand updated successfully",
+      "deleteSuccess": "Brand deleted successfully",
+      "deleteConfirm": "Are you sure you want to delete this brand?",
+      "duplicateSuccess": "Brand duplicated successfully",
+      "statusChanged": "Status changed successfully"
+    },
+    "actions": {
+      "newMarque": "New Brand",
+      "activate": "Activate",
+      "deactivate": "Deactivate"
+    }
+  },
+  "depot": {
+    "title": "Depot Management",
+    "subtitle": "Manage your counter and vehicle depots efficiently",
+    "newDepot": "New Depot",
+    "editDepot": "Edit Depot",
+    "typeDepot": "Depot Type",
+    "comptoir": "Counter",
+    "vehicule": "Vehicle",
+    "libelle": "Label",
+    "dossier": "Folder",
+    "depotSource": "Source Depot",
+    "clientEcart": "Client (Gap)",
+    "prixBSBR": "BS/BR Price",
+    "prixVente": "Sale Price",
+    "tarif": "Rate",
+    "adresse": "Address",
+    "idVeh": "Vehicle ID",
+    "vehicule": "Vehicle",
+    "typeDepotVehicule": "Vehicle Depot Type"
+  },
+  "caissier": {
+    "title": "Cashier Management",
+    "newCaissier": "New Cashier",
+    "modify": "Edit Cashier",
+    "nom": "Last Name",
+    "prenom": "First Name",
+    "poste": "Position",
+    "telephone": "Phone",
+    "email": "Email",
+    "dateEmbauche": "Hire Date",
+    "salaire": "Salary",
+    "selectCaissiers": "Select cashiers",
+    "chooseCaissiers": "Choose existing cashiers",
+    "createNew": "Create New Cashier",
+    "createNewTitle": "Create a New Cashier",
+    "selectedCount": "Selected cashiers ({{count}}):",
+    "assigned": "Assigned Cashiers ({{count}})",
+    "noAssigned": "No cashiers assigned",
+    "management": "Cashier Management"
+  },
+  "tictaac": {
+    "title": "TICTAAC PRO Connection",
+    "login": "TICTAAC PRO Login",
+    "password": "TICTAAC PRO Password",
+    "send": "Send to TICTAAC PRO",
+    "success": "Data sent to TICTAAC PRO successfully!"
+  },
+  "vehicle": {
+    "info": "Vehicle Information",
+    "details": "Vehicle Details"
+  },
+  "form": {
+    "required": "Required field",
+    "optional": "Optional",
+    "selectOption": "Select an option",
+    "enterValue": "Enter a value"
+  },
+  "message": {
+    "confirmDelete": "Are you sure you want to delete this item?",
+    "saveSuccess": "Save successful",
+    "deleteSuccess": "Delete successful",
+    "updateSuccess": "Update successful",
+    "createSuccess": "Create successful",
+    "error": "An error occurred",
+    "noData": "No data available",
+    "loading": "Loading..."
+  },
+  "common": {
+    "actions": {
+      "back": "Back",
+      "edit": "Edit",
+      "view": "View",
+      "create": "Create",
+      "add": "Add",
+      "update": "Update",
+      "cancel": "Cancel",
+      "delete": "Delete",
+      "save": "Save",
+      "send": "Send",
+      "close": "Close",
+      "open": "Open",
+      "search": "Search",
+      "filter": "Filter",
+      "export": "Export",
+      "import": "Import",
+      "print": "Print",
+      "refresh": "Refresh",
+      "manageCaissiers": "Manage Cashiers"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive",
+      "pending": "Pending",
+      "completed": "Completed",
+      "cancelled": "Cancelled",
+      "draft": "Draft"
+    },
+    "yes": "Yes",
+    "no": "No",
+    "all": "All",
+    "none": "None",
+    "total": "Total",
+    "count": "Count",
+    "date": "Date",
+    "time": "Time",
+    "name": "Name",
+    "description": "Description",
+    "type": "Type",
+    "details": "Details",
+    "information": "Information",
+    "settings": "Settings",
+    "configuration": "Configuration"
+  },
+  "currency": {
+    "euro": "€",
+    "format": "{{amount}} €"
+  },
+  "compte": {
+    "title": "Bank Accounts Management",
+    "subtitle": "View and manage all bank accounts",
+    "fields": {
+      "bank": "Bank",
+      "accountNumber": "Account number",
+      "accountName": "Account name",
+      "accountType": "Account type",
+      "currency": "Currency",
+      "openingDate": "Opening date",
+      "closingDate": "Closing date",
+      "status": "Status",
+      "balance": "Balance",
+      "overdraftLimit": "Overdraft limit",
+      "interestRate": "Interest rate",
+      "iban": "IBAN",
+      "bic": "BIC",
+      "notes": "Notes"
+    },
+    "accountTypes": {
+      "current": "Current",
+      "savings": "Savings",
+      "investment": "Investment",
+      "other": "Other"
+    },
+    "actions": {
+      "newCompte": "New Account",
+      "edit": "Edit",
+      "view": "View",
+      "delete": "Delete",
+      "duplicate": "Duplicate"
+    }
+  }
+}
